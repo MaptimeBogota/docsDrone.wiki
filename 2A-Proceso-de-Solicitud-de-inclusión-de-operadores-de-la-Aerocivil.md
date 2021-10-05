@@ -1,4 +1,5 @@
-Llenar el documento de esta página:
+El objetivo de esta sección es que después de realizados los pasos quede el registro en la siguiente página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx)
+En el archivo que hace referencia tiene los Explotadores (que pueden ser empresas) y los operadores (que son los pilotos).
 
 # Inscripción como operador Clase A
 
