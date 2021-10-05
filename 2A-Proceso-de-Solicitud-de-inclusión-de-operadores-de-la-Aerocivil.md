@@ -1,23 +1,37 @@
-El objetivo de esta sección es que después de realizados los pasos quede el registro en la siguiente página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx)
-En el archivo que hace referencia tiene los Explotadores (que pueden ser empresas) y los operadores (que son los pilotos).
+El objetivo de esta sección es que después de realizados los pasos de esta página, quede el registro en la siguiente página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx)
+En el archivo que hace referencia contiene los Explotadores (que pueden ser empresas o personas naturales) y los operadores (que son los pilotos).
 
-# Inscripción como operador Clase A
+# Inscripción Clase A
 
-* Inscripción de propietario.
-  * Nombre de la persona.
-  * Número de identificación.
-  * Dirección de residencia.
-  * Dirección de correo electrónico.
-* Drone.
+Se debe llenar un formulario con la siguiente información:
+
+* Fecha de solicitud.
+* Nombre del solicitante.
+* Documento de identificación.
+* Ciudad de emisión de la identificación.
+* Dirección.
+* Teléfono.
+* Correo.
+
+* Equipos (drones).
   * Marca.
   * Modelo.
   * Número de serie.
-* Placa en equipo visible y con ciertos datos.
-  * Nombre o razón social.
-  * Dirección física.
-  * Número telefónico de contacto.
+  * Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
+  * Fotografía del número de serie del equipo a inscribir.
+  * Fotografía de la placa con datos del propietario.
+    * Nombre o razón social.
+    * Dirección física.
+    * Número telefónico de contacto.
 
-Para poder registrarse en esta categoría se debe cumplir con todos los criterios siguientes:
+El formulario se puede obtener en la página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
+Aunque también está en este proyecto bajo el directorio "formatos".
+
+Tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
+
+En este caso el solicitante es el mismo operador del drone.
+
+Para poder registrarse en esta categoría se debe cumplir todos los siguientes criterios:
 
 * El drone deben tener un peso inferior a 250 gramos.
 * El vuelo se hará únicamente durante el día y en condiciones meteorológicas que permitan ver la aeronave en todo momento.
@@ -33,19 +47,44 @@ Para poder registrarse en esta categoría se debe cumplir con todos los criterio
 – El vuelo no puede arrojar objetos desde el aire.
 – El vuelo no se puede hacer cerca de cualquier aeronave tripulada.
 – No se hará una operación autónoma con el drones.
+- La operación del drone es solo para uso personal, como hobbie o recreacional.
+No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
 
 Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
 
-# Inscripción como operador Clase B
+# Inscripción Clase B
 
-* Inscripción explotador.
-  * Datos similares a los del propietario de la clase A.
-  * Mayor de edad: 18 años.
-* Inscripción equipos.
-* Inscripción operador.
-  * Puede o puede no ser el mismo que el explotador.
-* Seguro.
-  * Zurich, La Provisora o Mapfre.
+Se debe llenar un formulario con la siguiente información:
+
+* Fecha de solicitud.
+* Nombre del solicitante o razón social.
+* Documento de identificación, NIT o RUT.
+* Ciudad de emisión de la identificación.
+* Dirección.
+* Teléfono.
+* Correo.
+
+* Equipos (drones).
+  * Marca.
+  * Modelo.
+  * Número de serie.
+  * Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
+  * Fotografía del número de serie del equipo a inscribir.
+  * Fotografía de la placa con datos del propietario.
+    * Nombre o razón social.
+    * Dirección física.
+    * Número telefónico de contacto.
+
+* Inscripción operadores.
+  * Nombre.
+  * Teléfono.
+  * Número de documento.
+  * Municipio de expedición de documento.
+  * Dirección.
+  * Correo.
+
+Puede o puede no ser el mismo que el explotador.
+
 * Certificación
   * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
   * 80 horas mínimas exigidas por la normativa de la Aerocivil.
@@ -55,3 +94,7 @@ Para poder registrarse en esta categoría se debe cumplir con todos los criterio
 * ToDo
 
 Si no se cumple, no se podrá volar.
+
+# Inscripción Clase C
+
+Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que se va a utilizar.
