@@ -63,6 +63,7 @@ Se debe llenar un formulario con la siguiente información:
 * Dirección.
 * Teléfono.
 * Correo.
+* Copia del documento identificación Explotador más / RUT o / NIT
 
 * Equipos (drones).
   * Marca.
@@ -74,14 +75,30 @@ Se debe llenar un formulario con la siguiente información:
     * Nombre o razón social.
     * Dirección física.
     * Número telefónico de contacto.
+  * Información técnica de los UAS.
+    * Estado (país) de fabricación,
+    * Marca o nombre del fabricante o ensamblador
+    * Modelo.
+    * Número de serie.
+    * Color de la aeronave.
+    * Número de motores.
+    * Envergadura (en mm).
+    * Caracterización de la aeronave (ala fija, ala rotatoria, multirrotor, híbrido, etc.).
+    * MTOW.
+    * Descripción del(de los) sistema(s) de recuperación de emergencia (Si aplica).
+    * Si cuenta con equipo fijo instalado de fábrica (si aplica).
+    * Si cuenta con sistema ADS-B. En este caso, se debe describir el equipo instalado por el fabricante o que ha sido aprobado por este.
+    * Descripción clara de el uso que se le dará a los equipos.
 
-* Inscripción operadores.
+* Inscripción de operadores.
   * Nombre.
   * Teléfono.
   * Número de documento.
   * Municipio de expedición de documento.
   * Dirección.
   * Correo.
+  * Copia documento identificación.
+  * Certificado curso Operador UAS.
 
 Puede o puede no ser el mismo que el explotador.
 
@@ -97,4 +114,4 @@ Si no se cumple, no se podrá volar.
 
 # Inscripción Clase C
 
-Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que se va a utilizar.
+Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que se va a utilizar, y los alcances del mismo.
