@@ -25,6 +25,7 @@ Llenar el documento de esta página:
 * Inscripción operador.
   * Puede o puede no ser el mismo que el explotador.
 * Seguro.
+  * Zurich, La Provisora o Mapfre.
 * Certificación
   * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
   * 80 horas mínimas exigidas por la normativa de la Aerocivil.
