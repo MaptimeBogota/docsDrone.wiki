@@ -31,7 +31,7 @@ Más adelante se muestran como tal estos formularios.
     * Dirección física.
     * Número telefónico de contacto.
 
-En el formulario original, Tn solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
+En el formulario original, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
 En este caso el solicitante es el mismo operador del drone.
 
 ### Requerimientos
