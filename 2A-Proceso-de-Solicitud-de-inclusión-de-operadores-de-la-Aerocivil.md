@@ -1,5 +1,5 @@
 Después de realizados los pasos de esta página, se busca que la persona quede registrada en la base de datos de explotadores, la cual se encuentra en siguiente [página de la Aerocivil](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx).
-En ese archivo están los Explotadores (que pueden ser empresas o personas naturales) y los operadores (que son los pilotos), y las categorías de vuelos que pueden hacer.
+En ese archivo están los Explotadores (que pueden ser empresas o personas naturales) y los operadores (que son los pilotos), y las categorías de vuelos que pueden realizar.
 
 # Categorías
 
