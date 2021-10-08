@@ -1,9 +1,16 @@
-El objetivo de esta sección es que después de realizados los pasos de esta página, quede el registro en la siguiente página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx)
-En el archivo que hace referencia contiene los Explotadores (que pueden ser empresas o personas naturales) y los operadores (que son los pilotos).
+Después de realizados los pasos de esta página, se busca que la persona quede registrada en la base de datos de explotadores, la cual se encuentra en siguiente [página de la Aerocivil](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/Paginas/Explotadores-Registrados.aspx).
+En ese archivo están los Explotadores (que pueden ser empresas o personas naturales) y los operadores (que son los pilotos), y las categorías de vuelos que pueden hacer.
 
-# Inscripción Clase A
+# Categorías
 
-Se debe llenar un formulario con la siguiente información:
+Primero que todo, es necesario saber en qué categorías se va a volar.
+A continuación se describen las limitantes de cada categoría.
+Si se sobrepasa una limitante de una categoría, se pasa automáticamente a la siguiente.
+
+## Clase A
+
+Se debe llenar un formulario con la siguiente información.
+Más adelante se muestran como tal estos formularios.
 
 * Fecha de solicitud.
 * Nombre del solicitante.
@@ -24,12 +31,10 @@ Se debe llenar un formulario con la siguiente información:
     * Dirección física.
     * Número telefónico de contacto.
 
-El formulario se puede obtener en la página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
-Aunque también está en este proyecto bajo el directorio "formatos".
-
-Tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
-
+En el formulario original, Tn solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
 En este caso el solicitante es el mismo operador del drone.
+
+### Requerimientos
 
 Para poder registrarse en esta categoría se debe cumplir todos los siguientes criterios:
 
@@ -42,17 +47,17 @@ Para poder registrarse en esta categoría se debe cumplir todos los siguientes c
   * Edificios.
   * Aeropuertos - 5 km a la redonda.
 * El vuelo no se realizará en zonas restringidas o prohibidas del espacio aéreo, ni en lugares sensibles: instalaciones militares, policiales, o centros carcelarios.
-– El vuelo no se hará en un radio de 1.8Km de cualquier lugar en el que se encuentre el presidente, vicepresidente u otras autoridades nacionales y extranjeras.
-– El vuelo no puede transportar animales.
-– El vuelo no puede arrojar objetos desde el aire.
-– El vuelo no se puede hacer cerca de cualquier aeronave tripulada.
-– No se hará una operación autónoma con el drones.
-- La operación del drone es solo para uso personal, como hobbie o recreacional.
-No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
+* El vuelo no se hará en un radio de 1.8Km de cualquier lugar en el que se encuentre el presidente, vicepresidente u otras autoridades nacionales y extranjeras.
+* El vuelo no puede transportar animales.
+* El vuelo no puede arrojar objetos desde el aire.
+* El vuelo no se puede hacer cerca de cualquier aeronave tripulada.
+* No se hará una operación autónoma con el drones.
+* La operación del drone es solo para uso personal, como hobbie o recreacional.
+* No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
 
 Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
 
-# Inscripción Clase B
+## Clase B
 
 Se debe llenar un formulario con la siguiente información:
 
@@ -84,7 +89,7 @@ Se debe llenar un formulario con la siguiente información:
     * Número de motores.
     * Envergadura (en mm).
     * Caracterización de la aeronave (ala fija, ala rotatoria, multirrotor, híbrido, etc.).
-    * MTOW.
+    * MTOW - Peso Máximo al despegue
     * Descripción del(de los) sistema(s) de recuperación de emergencia (Si aplica).
     * Si cuenta con equipo fijo instalado de fábrica (si aplica).
     * Si cuenta con sistema ADS-B. En este caso, se debe describir el equipo instalado por el fabricante o que ha sido aprobado por este.
@@ -100,7 +105,7 @@ Se debe llenar un formulario con la siguiente información:
   * Copia documento identificación.
   * Certificado curso Operador UAS.
 
-Puede o puede no ser el mismo que el explotador.
+Puede o no ser el mismo que el explotador sea el mismo operador.
 
 * Certificación
   * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
@@ -110,8 +115,17 @@ Para poder registrarse en esta categoría se debe cumplir con todos los criterio
 
 * ToDo
 
-Si no se cumple, no se podrá volar.
-
-# Inscripción Clase C
+## Clase C
 
 Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que se va a utilizar, y los alcances del mismo.
+
+# Formularios
+
+Los formularios están bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
+En dicho lugar se pueden obtener los formularios originales, y unos adaptados para facilitar el llenado.
+
+El lugar oficial desde donde se pueden descargar es: El formulario se puede obtener en la página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
+Aunque también está en este proyecto bajo el directorio "formatos".
+
+En el formato original, para la clase A solo se llena la primera hoja.
+Para las clase B y C son las páginas 2 y 3.
