@@ -78,7 +78,6 @@ Datos del explotador
 
 Datos de los drones
 
-Equipos (drones).
 * Marca.
 * Modelo.
 * Número de serie.
