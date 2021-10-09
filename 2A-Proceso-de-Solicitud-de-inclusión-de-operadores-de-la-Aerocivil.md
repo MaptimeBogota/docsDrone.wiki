@@ -178,6 +178,8 @@ Aquí se muestra la lista de documentos a enviar.
 
 ## Clase A
 
+ToDo
+
 ## Clase B
 
 * Carta de solicitud de inclusión - Formulario.
