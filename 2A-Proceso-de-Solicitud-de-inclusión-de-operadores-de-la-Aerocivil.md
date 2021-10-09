@@ -138,7 +138,7 @@ Una vez se ha seleccionado una clase de operación del drone, se procede a llena
 Los formularios están bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
 En dicho lugar se pueden obtener los formularios originales, y unos adaptados para facilitar el llenado.
 
-El lugar oficial desde donde se pueden descargar es: El formulario se puede obtener en la página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
+El lugar oficial desde donde se pueden descargar es: El formulario se puede obtener en la [página de la Aerocivil](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
 Aunque también está en este proyecto bajo el directorio "formatos".
 
 En el formato original de la Aerovicil, para la clase A solo se llena la primera hoja.
