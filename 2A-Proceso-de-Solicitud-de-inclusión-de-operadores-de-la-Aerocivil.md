@@ -171,6 +171,8 @@ Aquí una explicación de algunos campos:
 * Si cuenta con equipo fijo instalado de fábrica - ToDo Realmente no se sabe.
 * Si cuenta con un sistema ADS-B Automatic Dependent Surveillance – Broadcast (Vigilancia Dependiente Automática – Transmisión), el cual permite informarle a otras aeronaves de su posición.
 
+Nota. – El equipo adicional que tenga instalado el UA no deberá superar el MTOW indicado por su fabricante o constructor.
+
 # Presentación de documentos
 
 Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
