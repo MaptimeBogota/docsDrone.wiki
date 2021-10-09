@@ -35,7 +35,7 @@ Datos de los drones
   * Número telefónico de contacto.
 
 En el formulario original de la Aerocivil, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
-En este caso el solicitante es el mismo operador del drone.
+En este caso los datos del solicitante, o explotador son los mismos del operador del drone (piloto).
 
 ### Requerimientos
 
@@ -103,6 +103,7 @@ Datos de los drones
   * Descripción clara de el uso que se le dará a los equipos.
 
 Datos de los operadores
+
 * Inscripción de operadores.
 * Nombre.
 * Teléfono.
@@ -113,9 +114,9 @@ Datos de los operadores
 * Copia documento identificación.
 * Certificado curso Operador UAS.
 
-Puede o no ser el mismo que el explotador sea el mismo operador.
+En este caso el explotador puede no ser el mismo operador / piloto.
 
-Certificación
+La certificación de los pilotos requiere lo siguiente:
 
 * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
 * 80 horas mínimas exigidas por la normativa de la Aerocivil.
@@ -136,7 +137,7 @@ En dicho lugar se pueden obtener los formularios originales, y unos adaptados pa
 El lugar oficial desde donde se pueden descargar es: El formulario se puede obtener en la página: [https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20INSCRIPCIONES%20UAS_AEROCIVILCOL.pdf).
 Aunque también está en este proyecto bajo el directorio "formatos".
 
-En el formato original, para la clase A solo se llena la primera hoja.
+En el formato original de la Aerovicil, para la clase A solo se llena la primera hoja.
 Para las clase B y C son las páginas 2 y 3.
 
 Los formularios siguen las directricen de la norma (Resolución 04201 de 27 de diciembre de 2018 ítem 2.4) y que también está descrito en los documentos de la Aerocivil (RAC 91 Apéndice 13 ítem 2.4)
@@ -147,7 +148,6 @@ Debido a que el formulario es una carta, la cual está dirigida al director de S
 El nombre de dicha persona se puede conseguir en el [organigrama](https://www.aerocivil.gov.co/aerocivil/organigrama).
 
 Después es necesario llenar la tabla con los datos indicados.
-
 En las direcciones no hay que olvidar incluir el municipio y el departamento.
 
 Posterior a la tabla, se debe describir el uso que se le dará al dron, explicando el tipo de vuelos que se realizarán.
