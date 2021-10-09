@@ -149,7 +149,7 @@ Los formularios siguen las directricen de la norma (Resolución 04201 de 27 de d
 Los formularios adaptados de este proyecto son:
 
 * Clase A - ToDo
-* [Clave B y C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseByC.docx)
+* [Clase B y C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseByC.docx)
 
 ## Diligenciamiento
 
