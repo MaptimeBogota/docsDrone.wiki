@@ -146,6 +146,11 @@ Para las clase B y C son las páginas 2 y 3.
 
 Los formularios siguen las directricen de la norma (Resolución 04201 de 27 de diciembre de 2018 ítem 2.4) y que también está descrito en los documentos de la Aerocivil (RAC 91 Apéndice 13 ítem 2.4)
 
+Los formularios adaptados de este proyecto son:
+
+* Clase A - ToDo
+* [Clave B y C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseByC.docx)
+
 ## Diligenciamiento
 
 Debido a que el formulario es una carta, la cual está dirigida al director de Servicios de Navegación Aérea, se puede buscar quién es el actual Directorio de dicha área.
