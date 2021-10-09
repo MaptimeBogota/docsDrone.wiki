@@ -117,6 +117,8 @@ Datos de los operadores
 
 En este caso el explotador puede no ser el mismo operador / piloto.
 
+### Requerimientos
+
 La certificación de los pilotos requiere lo siguiente:
 
 * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
