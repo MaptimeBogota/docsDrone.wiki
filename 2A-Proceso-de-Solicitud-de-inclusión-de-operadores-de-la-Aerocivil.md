@@ -148,8 +148,12 @@ Los formularios siguen las directricen de la norma (Resolución 04201 de 27 de d
 
 Los [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos) adaptados de este proyecto son:
 
-* Clase A - ToDo
-* [Clase B y C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseByC.docx)
+* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseA.docx)
+* [Clase B](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseB.docx)
+* [Clase C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseC.docx)
+
+La ventaja de usar los formatos de este proyecto es que son en Word, lo cual permite su fácil modificación.
+Por otro lado, el formato base tiene campo para un solo drone y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
 
 ## Diligenciamiento
 
@@ -185,9 +189,12 @@ Aquí se muestra la lista de documentos a enviar.
 
 ## Clase A
 
-ToDo
+* Carta de solicitud de inclusión - Formulario.
+* Copia de la factura del drone.
+* Fotografía del número de serie del drone.
+* Fotografía de la placa del drone.
 
-## Clase B
+## Clase B y C
 
 * Carta de solicitud de inclusión - Formulario.
 * Información técnica del UAS.
