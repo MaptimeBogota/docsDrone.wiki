@@ -171,6 +171,25 @@ Aquí una explicación de algunos campos:
 * Si cuenta con equipo fijo instalado de fábrica - ToDo Realmente no se sabe.
 * Si cuenta con un sistema ADS-B Automatic Dependent Surveillance – Broadcast (Vigilancia Dependiente Automática – Transmisión), el cual permite informarle a otras aeronaves de su posición.
 
+# Presentación de documentos
+
+Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
+Aquí se muestra la lista de documentos a enviar.
+
+## Clase A
+
+## Clase B
+
+* Carta de solicitud de inclusión - Formulario.
+* Información técnica del UAS.
+* Copia de la factura del drone.
+* Fotografía del número de serie del drone.
+* Fotografía de la placa del drone.
+* Copia del documento de identidad del explotador o NIT.
+* Copia del RUT.
+* Copia del documento de identidad de cada piloto.
+* Certificado del curso de operador UAS de cada piloto.
+
 # Curso de operador de drones
 
 Para poder volar en la clase B el piloto debe cumplir con lo siguiente (Tomado de la norma):
@@ -219,22 +238,3 @@ Para poder volar en la clase B el piloto debe cumplir con lo siguiente (Tomado d
 * Demostrar que realizó y aprobó un curso práctico en un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programas en ingeniería aeronáutica o aeroespacial y con un programa de educación continuada en UAS o RPAS, a través del cual haya obtenido experiencia de, por lo menos, diez (10) horas de vuelo que incluyan, al menos, cuarenta (40) aterrizajes o recuperaciones, y diez (10) horas de simulador UAS, y entrenamiento específico acerca de:
    * El conocimiento de la UA específica que vaya a operar junto con su equipo de control, capacidades, limitaciones, velocidades, software asociado, etc.
    * Los procedimientos normales, de emergencia y dispositivos de seguridad disponibles.
-
-# Presentación de documentos
-
-Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
-Aquí se muestra la lista de documentos a enviar.
-
-## Clase A
-
-## Clase B
-
-* Carta de solicitud de inclusión - Formulario.
-* Información técnica del UAS.
-* Copia de la factura del drone.
-* Fotografía del número de serie del drone.
-* Fotografía de la placa del drone.
-* Copia del documento de identidad del explotador o NIT.
-* Copia del RUT.
-* Copia del documento de identidad de cada piloto.
-* Certificado del curso de operador UAS de cada piloto.
