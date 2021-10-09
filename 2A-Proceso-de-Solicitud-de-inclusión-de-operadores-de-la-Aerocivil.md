@@ -79,45 +79,47 @@ Datos del explotador
 Datos de los drones
 
 Equipos (drones).
-  * Marca.
+* Marca.
+* Modelo.
+* Número de serie.
+* Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
+* Fotografía del número de serie del equipo a inscribir.
+* Fotografía de la placa con datos del propietario.
+  * Nombre o razón social.
+  * Dirección física.
+  * Número telefónico de contacto.
+* Información técnica de los UAS.
+  * Estado (país) de fabricación,
+  * Marca o nombre del fabricante o ensamblador
   * Modelo.
   * Número de serie.
-  * Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
-  * Fotografía del número de serie del equipo a inscribir.
-  * Fotografía de la placa con datos del propietario.
-    * Nombre o razón social.
-    * Dirección física.
-    * Número telefónico de contacto.
-  * Información técnica de los UAS.
-    * Estado (país) de fabricación,
-    * Marca o nombre del fabricante o ensamblador
-    * Modelo.
-    * Número de serie.
-    * Color de la aeronave.
-    * Número de motores.
-    * Envergadura (en mm).
-    * Caracterización de la aeronave (ala fija, ala rotatoria, multirrotor, híbrido, etc.).
-    * MTOW - Peso Máximo al despegue
-    * Descripción del(de los) sistema(s) de recuperación de emergencia (Si aplica).
-    * Si cuenta con equipo fijo instalado de fábrica (si aplica).
-    * Si cuenta con sistema ADS-B. En este caso, se debe describir el equipo instalado por el fabricante o que ha sido aprobado por este.
-    * Descripción clara de el uso que se le dará a los equipos.
+  * Color de la aeronave.
+  * Número de motores.
+  * Envergadura (en mm).
+  * Caracterización de la aeronave (ala fija, ala rotatoria, multirrotor, híbrido, etc.).
+  * MTOW - Peso Máximo al despegue
+  * Descripción del(de los) sistema(s) de recuperación de emergencia (Si aplica).
+  * Si cuenta con equipo fijo instalado de fábrica (si aplica).
+  * Si cuenta con sistema ADS-B. En este caso, se debe describir el equipo instalado por el fabricante o que ha sido aprobado por este.
+  * Descripción clara de el uso que se le dará a los equipos.
 
+Datos de los operadores
 * Inscripción de operadores.
-  * Nombre.
-  * Teléfono.
-  * Número de documento.
-  * Municipio de expedición de documento.
-  * Dirección.
-  * Correo.
-  * Copia documento identificación.
-  * Certificado curso Operador UAS.
+* Nombre.
+* Teléfono.
+* Número de documento.
+* Municipio de expedición de documento.
+* Dirección.
+* Correo.
+* Copia documento identificación.
+* Certificado curso Operador UAS.
 
 Puede o no ser el mismo que el explotador sea el mismo operador.
 
-* Certificación
-  * El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
-  * 80 horas mínimas exigidas por la normativa de la Aerocivil.
+Certificación
+
+* El curso debe estar acreditado por un centro aeronáutico avalado por la Aerocivil en Colombia.
+* 80 horas mínimas exigidas por la normativa de la Aerocivil.
 
 Para poder registrarse en esta categoría se debe cumplir con todos los criterios siguientes:
 
