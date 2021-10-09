@@ -206,9 +206,9 @@ Aquí se muestra la lista de documentos a enviar.
 * Copia del documento de identidad de cada piloto.
 * Certificado del curso de operador UAS de cada piloto.
 
-# Curso de operador de drones
+# Requerimientos para el piloto de clase B o C
 
-Para poder volar en la clase B el piloto debe cumplir con lo siguiente (Tomado de la norma):
+Para poder volar en la clase B o C el piloto debe cumplir con lo siguiente (Tomado de la norma):
 
 * Ser mayor de 18 años.
 * Demostrar que realizó y aprobó un curso teórico, certificado por un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programa de ingeniería aeronáutica o aeroespacial y programa de educación continuada en UAS o RPAS, de, por lo menos, 60 horas, a través del cual haya recibido capacitación acerca de:
