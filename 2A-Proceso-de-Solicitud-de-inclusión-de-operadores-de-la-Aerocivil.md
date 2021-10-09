@@ -132,7 +132,7 @@ Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que
 
 # Formularios
 
-Una vez se ha seleccionado una clase, se procede a llenar el formulario apropiado.
+Una vez se ha seleccionado una clase de operación del drone, se procede a llenar el formulario apropiado.
 Los formularios están bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
 En dicho lugar se pueden obtener los formularios originales, y unos adaptados para facilitar el llenado.
 
