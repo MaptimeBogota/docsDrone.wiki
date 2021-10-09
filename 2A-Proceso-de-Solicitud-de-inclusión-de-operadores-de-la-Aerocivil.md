@@ -12,6 +12,8 @@ Si se sobrepasa una limitante de una categoría, se pasa automáticamente a la s
 Se debe llenar un formulario con la siguiente información.
 Más adelante se muestran como tal estos formularios.
 
+Datos del explotador
+
 * Fecha de solicitud.
 * Nombre del solicitante.
 * Documento de identificación.
@@ -20,18 +22,19 @@ Más adelante se muestran como tal estos formularios.
 * Teléfono.
 * Correo.
 
-* Equipos (drones).
-  * Marca.
-  * Modelo.
-  * Número de serie.
-  * Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
-  * Fotografía del número de serie del equipo a inscribir.
-  * Fotografía de la placa con datos del propietario.
-    * Nombre o razón social.
-    * Dirección física.
-    * Número telefónico de contacto.
+Datos de los drones
 
-En el formulario original, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
+* Marca.
+* Modelo.
+* Número de serie.
+* Copia simple de la factura o documento similar que acredite la propiedad del equipo o equipos a inscribir.
+* Fotografía del número de serie del equipo a inscribir.
+* Fotografía de la placa con datos del propietario.
+  * Nombre o razón social.
+  * Dirección física.
+  * Número telefónico de contacto.
+
+En el formulario original de la Aerocivil, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
 En este caso el solicitante es el mismo operador del drone.
 
 ### Requerimientos
@@ -59,7 +62,10 @@ Si no cumple con todos los elementos anteriormente indicados, entonces se debe h
 
 ## Clase B
 
-Se debe llenar un formulario con la siguiente información:
+Se debe llenar un formulario con la siguiente información.
+Más adelante se muestra dónde están estos formularios.
+
+Datos del explotador
 
 * Fecha de solicitud.
 * Nombre del solicitante o razón social.
@@ -70,7 +76,9 @@ Se debe llenar un formulario con la siguiente información:
 * Correo.
 * Copia del documento identificación Explotador más / RUT o / NIT
 
-* Equipos (drones).
+Datos de los drones
+
+Equipos (drones).
   * Marca.
   * Modelo.
   * Número de serie.
@@ -132,16 +140,79 @@ Para las clase B y C son las páginas 2 y 3.
 
 Los formularios siguen las directricen de la norma (Resolución 04201 de 27 de diciembre de 2018 ítem 2.4) y que también está descrito en los documentos de la Aerocivil (RAC 91 Apéndice 13 ítem 2.4)
 
-## Llenado
+## Diligenciamiento
 
 Debido a que el formulario es una carta, la cual está dirigida al director de Servicios de Navegación Aérea, se puede buscar quién es el actual Directorio de dicha área.
-El nombre se puede conseguir en el [organigrama](https://www.aerocivil.gov.co/aerocivil/organigrama).
+El nombre de dicha persona se puede conseguir en el [organigrama](https://www.aerocivil.gov.co/aerocivil/organigrama).
 
 Después es necesario llenar la tabla con los datos indicados.
 
-Posterior a la tabla, se debe describir el uso que se le dará al dron, donde se explican los posibles usos que tendrá en dicha clase.
+En las direcciones no hay que olvidar incluir el municipio y el departamento.
 
+Posterior a la tabla, se debe describir el uso que se le dará al dron, explicando el tipo de vuelos que se realizarán.
+Es importante que los tipos de vuelo que se indiquen queden dentro de la clase solicitada.
 
+## Información técnica
 
+Para la clase B y C es necesario indicar la información técnica del drone.
+En el formato propuesto, hay una tabla para llenar esta información más fácilmente.
+
+Aquí una explicación de algunos campos:
+
+* La envergadura es la distancia máxima entre motores; en el caso de un cuadricóptero es la diagonal.
+* La caracterización del drone es el tipo de drone, donde los drones dji son de ala rotatoria multirrotor. 
+* El MTOW es el peso máximo al despegue - Maximum takeoff weight. Esto quiere decir el peso que puede levantar, incluyendo el drone mismo más otra posible carga.
+* Descripción del/de los sistema(s) de recuperación de emergencia - ToDo Realmente no se sabe qué es.
+* Si cuenta con equipo fijo instalado de fábrica - ToDo Realmente no se sabe.
+* Si cuenta con un sistema ADS-B Automatic Dependent Surveillance – Broadcast (Vigilancia Dependiente Automática – Transmisión), el cual permite informarle a otras aeronaves de su posición.
+
+# Curso de operador de drones
+
+Para poder volar en la clase B el piloto debe cumplir con lo siguiente (Tomado de la norma):
+
+* Ser mayor de 18 años.
+* Demostrar que realizó y aprobó un curso teórico, certificado por un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programa de ingeniería aeronáutica o aeroespacial y programa de educación continuada en UAS o RPAS, de, por lo menos, 60 horas, a través del cual haya recibido capacitación acerca de:
+  * Derecho aéreo.
+    * Las disposiciones y regulaciones aéreas pertinentes a la operación UAS contenidas en este Apéndice y en los Reglamentos Aeronáuticos de Colombia.
+    * Las reglas del aire (reglas generales de vuelo).
+    * Los servicios de tránsito aéreo.
+    * Los espacios aéreos.
+  * Nociones generales de aerodinámica y su aplicación al vuelo de UAS.
+  * Meteorología aeronáutica básica.
+    * Interpretación y aplicación de la información meteorológica (METAR, SPECI, TAFOR).
+    * Fenómenos meteorológicos que pueden afectar la operación (viento, nubes, temperatura, presión atmosférica, turbulencia, oscurecimiento, cizalladuras, etc.).
+    * Principios de altimetría.
+  * Navegación.
+    * Principios generales, navegación visual y a estima.
+    * Coordenadas geográficas.
+    * Sistemas de posicionamiento global.
+    * Cartas visuales, de área y de aeródromo.
+  * Procedimientos operacionales.
+    * Uso de documentación aeronáutica (AIP, NOTAM, etc.).
+    * Limitaciones.
+    * Vuelo nocturno.
+    * Prevención de accidentes.
+    * Manual de operaciones.
+  * Comunicaciones aeronáuticas.
+    * Procedimientos radiotelefónicos básicos.
+    * Fraseología de aeródromo.
+  * Actuación humana.
+    * Factores humanos.
+    * Gestión de amenazas y errores.
+  * Conocimientos generales de SMS.
+    * Introducción al SMS.
+    * Conceptos básicos de seguridad operacional.
+    * Introducción a la gestión de la seguridad operacional.
+    * Peligros y gestión del riesgo operacional.
+    * Planeamiento del SMS.
+  * Performance (principios de vuelo, aplicados a la caracterización del UAS) y planificación del vuelo.
+  * Conocimientos generales de la aeronave no tripulada.
+    * Motores.
+    * Equipamiento.
+    * Sistemas de control.
+    * Sistemas de seguridad.
+* Demostrar que realizó y aprobó un curso práctico en un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programas en ingeniería aeronáutica o aeroespacial y con un programa de educación continuada en UAS o RPAS, a través del cual haya obtenido experiencia de, por lo menos, diez (10) horas de vuelo que incluyan, al menos, cuarenta (40) aterrizajes o recuperaciones, y diez (10) horas de simulador UAS, y entrenamiento específico acerca de:
+   * El conocimiento de la UA específica que vaya a operar junto con su equipo de control, capacidades, limitaciones, velocidades, software asociado, etc.
+   * Los procedimientos normales, de emergencia y dispositivos de seguridad disponibles.
 
 # Documentos anexos
