@@ -1,13 +1,14 @@
-
-* Información general y detallada de la empresa (explotadora) u operador (Piloto)
-* Características físicas y de funcionamiento detalladas del equipo o equipos que se utilizarán en las misiones
-* Características de seguridad del equipo (manejo de emergencias, entre otras), documentos de importación (si aplican).
-* Todos los procesos que se ejecutarán para garantizar eventuales comunicaciones con los miembros actuales del espacio aéreo en el país: torres de control, otras aeronaves, etc.
+En esta página se lista el formulario que hay que llenar dependiendo de la clase de operación.
+Para detalles de los documentos, se puede ver la sección 2A.
 
 # Inscripción como operador Clase A
 
-ToDo
+* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseA.docx)
 
 # Inscripción como operador Clase B
 
-ToDo
+* [Clase B](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseB.docx)
+
+# Inscripción como operador Clase C
+
+* [Clase C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseC.docx)
