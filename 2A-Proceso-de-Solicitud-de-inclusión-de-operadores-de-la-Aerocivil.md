@@ -6,6 +6,7 @@ En ese archivo están los Explotadores (que pueden ser empresas o personas natur
 Primero que todo, es necesario saber en qué categorías se va a volar.
 A continuación se describen las limitantes de cada categoría.
 Si se sobrepasa una limitante de una categoría, se pasa automáticamente a la siguiente.
+Aquí se debe escoger una clase en la que se va a volar.
 
 ## Clase A
 
@@ -131,6 +132,7 @@ Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que
 
 # Formularios
 
+Una vez se ha seleccionado una clase, se procede a llenar el formulario apropiado.
 Los formularios están bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
 En dicho lugar se pueden obtener los formularios originales, y unos adaptados para facilitar el llenado.
 
@@ -153,7 +155,7 @@ En las direcciones no hay que olvidar incluir el municipio y el departamento.
 Posterior a la tabla, se debe describir el uso que se le dará al dron, explicando el tipo de vuelos que se realizarán.
 Es importante que los tipos de vuelo que se indiquen queden dentro de la clase solicitada.
 
-## Información técnica
+### Información técnica
 
 Para la clase B y C es necesario indicar la información técnica del drone.
 En el formato propuesto, hay una tabla para llenar esta información más fácilmente.
@@ -216,4 +218,21 @@ Para poder volar en la clase B el piloto debe cumplir con lo siguiente (Tomado d
    * El conocimiento de la UA específica que vaya a operar junto con su equipo de control, capacidades, limitaciones, velocidades, software asociado, etc.
    * Los procedimientos normales, de emergencia y dispositivos de seguridad disponibles.
 
-# Documentos anexos
+# Presentación de documentos
+
+Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
+Aquí se muestra la lista de documentos a enviar.
+
+## Clase A
+
+## Clase B
+
+* Carta de solicitud de inclusión - Formulario.
+* Información técnica del UAS.
+* Copia de la factura del drone.
+* Fotografía del número de serie del drone.
+* Fotografía de la placa del drone.
+* Copia del documento de identidad del explotador o NIT.
+* Copia del RUT.
+* Copia del documento de identidad de cada piloto.
+* Certificado del curso de operador UAS de cada piloto.
