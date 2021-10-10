@@ -5,9 +5,9 @@ De acuerdo al RAC 91 apéndice 13 adjunto 1, el Manual de Operación y Mantenimi
 3. Declaración de cumplimiento.
 4. Control del manual y revisiones.
 5. Descripción de la organización.
-5.1. Estructura (organigrama).
-5.2. Personal involucrado (operadores, observadores, técnicos a cargo del mantenimiento, etc.).
-5.3. Responsabilidad y deberes del personal.
+    5.1. Estructura (organigrama).
+    5.2. Personal involucrado (operadores, observadores, técnicos a cargo del mantenimiento, etc.).
+    5.3. Responsabilidad y deberes del personal.
 6. Descripción de los UAS que se operarán.
 7. Limitaciones y condiciones de operación.
 8. Control operacional (descripción del método de supervisión de las operaciones).
@@ -15,9 +15,9 @@ De acuerdo al RAC 91 apéndice 13 adjunto 1, el Manual de Operación y Mantenimi
 10. Procedimientos operacionales de emergencia (listas de verificación en situaciones de emergencia).
 11. Operaciones especiales, si aplican (nocturna, transporte, etc.).
 12. Gestión de riesgos y errores.
-12.1. Identificación de peligros.
-12.2. Evaluación y estrategias de mitigación de riesgos.
-12.3. Proceso de definición y aplicación de medidas correctivas.
+    12.1. Identificación de peligros.
+    12.2. Evaluación y estrategias de mitigación de riesgos.
+    12.3. Proceso de definición y aplicación de medidas correctivas.
 13. Método de gestión de accidentes e incidentes.
 14. Métodos, procedimientos y prácticas aplicables al mantenimiento de los UAS.
 15. Método de gestión documental y de registros.
