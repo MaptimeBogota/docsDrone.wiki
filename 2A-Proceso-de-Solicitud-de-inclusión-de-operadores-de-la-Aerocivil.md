@@ -38,9 +38,37 @@ Datos de los drones
 En el formulario original de la Aerocivil, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
 En este caso los datos del solicitante, o explotador son los mismos del operador del drone (piloto).
 
-### Requerimientos
+### Limitaciones
 
-Para poder registrarse en esta categoría se debe cumplir todos los siguientes criterios:
+Para poder registrarse en esta categoría se debe cumplir todas las siguientes limitaciones:
+
+La UA deberá tener un MTOW de hasta 25 kg.
+(2) La UA no deberá exceder, en su velocidad, de 50 MPH (44 kt u 80 km/h o 22 m/seg).
+(3) El operador deberá mantener la aeronave no tripulada en el alcance de línea de vista (VLOS) en un radio máximo de operación de 500 m horizontales durante todas las fases del vuelo. Si la pierde, deberá interrumpir inmediatamente la operación.
+(4) La operación no podrá efectuarse directamente sobre público, reuniones de personas al aire libre, aglomeraciones de edificios, ciudades u otras áreas pobladas o congestionadas.
+(5) La totalidad de la operación deberá llevarse a cabo solamente en horas diurnas, desde 15 minutos después de la salida del sol y hasta 15 minutos previos a la puesta del sol, en condiciones VMC y bajo reglas VFR. Sin embargo, podrán realizarse operaciones con UAS de Clase A en horas nocturnas siempre y cuando se haga en zonas despobladas y libres de obstáculos, y la UA cuente con iluminación que la haga fácilmente visible.
+Nota. – Como referencia, las horas de salida y puesta del sol con respecto a los aeródromos públicos se encuentran publicadas en la AIP Colombia.
+(6) Todo vuelo deberá efectuarse a una altura no superior de 400 ft (123 m AGL) sobre tierra o sobre agua.
+(7) Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del UAS.
+(8) La distancia mínima de las nubes respecto de la UA no podrá ser menor de 500 ft (150 m).
+(9) La operación solamente podrá realizarse dentro de espacio aéreo Clase G (no controlado).
+(10) No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
+(11) No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
+(12) No se podrán realizar actividades de aspersión (fumigación) aérea ni ningún otro trabajo aéreo especial diferente de la simple captura de imágenes, fijas o en movimiento.
+(13) No se podrán realizar operaciones de transporte de objetos de ningún tipo (p. ej., paquetería o Courier).
+(14) No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con estos.
+(15) No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la UAEAC sin contar con la previa autorización de la DSNA, dependencia que coordinará previamente con la AAAE cuando ello sea pertinente.
+(16) Una persona solamente podrá operar un UAS a la vez.
+(17) No deberá realizarse la operación desde un vehículo terrestre o acuático o aeronave en movimiento.
+(18) No deberá arrojarse objeto alguno desde la UA estando en vuelo.
+(19) No se podrán transportar animales.
+(20) No se podrán realizar operaciones autónomas.
+(21) No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
+(22) No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
+(23) No se podrán realizar operaciones dentro de un radio de 1 km (0,6 NM) alrededor del perímetro de bases militares o de policía, cárceles, infraestructura crítica o de cualquier aeronave tripulada en operación.
+(24) No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
+(25) En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, una UA siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
+(b) Con excepción de los numerales (21), (22), (23) y (24), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada hará que, sin consideración del MTOW de la aeronave no tripulada, sean exigibles los requisitos de operación y limitaciones establecidos para lo UAS de la Clase B en el capítulo 3 de este Apéndice.
 
 * El drone deben tener un peso inferior a 250 gramos.
 * El vuelo se hará únicamente durante el día y en condiciones meteorológicas que permitan ver la aeronave en todo momento.
@@ -60,6 +88,19 @@ Para poder registrarse en esta categoría se debe cumplir todos los siguientes c
 * No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
 
 Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
+
+### Condiciones
+
+(a) Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
+(b) El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
+(c) El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y la UA esté funcionando apropiadamente.
+(d) El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
+(e) El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS. Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema.
+(f) Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar la UA.
+(g) Si en el espacio aéreo donde esté operando una UA se encontrare otra UA, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
+(h) Si el operador evidencia que hay señales que interfieren con la operación del UAS, deberá interrumpirla inmediatamente.
+(i) El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
+(j) Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación segura.
 
 ## Clase B
 
@@ -117,7 +158,7 @@ Datos de los operadores
 
 En este caso el explotador puede no ser el mismo operador / piloto.
 
-### Requerimientos
+### Limitaciones
 
 La certificación de los pilotos requiere lo siguiente:
 
@@ -126,7 +167,84 @@ La certificación de los pilotos requiere lo siguiente:
 
 Para poder registrarse en esta categoría se debe cumplir con todos los criterios siguientes:
 
-* ToDo
+(a) La operación de UAS de Clase B estará sujeta a las siguientes limitaciones:
+(1) La UA deberá tener un MTOW de hasta 150 kg.
+(2) La UA no deberá exceder, en su velocidad, de 100 MPH (87 kt o 160 km/h o 44 m/seg).
+(3) El operador deberá mantener la aeronave no tripulada en el alcance de línea de vista
+(VLOS) en un radio máximo de operación de 750 m horizontales durante todas las fases del vuelo. Si la pierde, deberá interrumpir inmediatamente la operación.
+(4) Todo vuelo deberá efectuarse a una altura no superior de 400 ft (123 m AGL) sobre tierra o sobre agua.
+(5) Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del UAS.
+(6) La distancia mínima de las nubes respecto de la UA no podrá ser menor de 500 ft (150 m).
+(7) No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
+(8) No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
+(9) Cualquier operación aérea que implique trabajos aéreos especiales diferentes de la simple captura de imágenes, fijas o en movimiento, requerirá de permiso especial de la UAEAC.
+(10) No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con ellos.
+(11) No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la UAEAC sin contar con la previa autorización de la DSNA, dependencia que coordinará previamente con la AAAE cuando ello sea pertinente.
+(12) Una persona solamente podrá operar un UAS a la vez, excepto para los casos en que la UAEAC autorice operaciones tipo enjambre.
+(13) Excepto cuando se trate de operaciones de aspersión agrícola debidamente autorizadas, no deberá arrojarse objeto alguno desde la UA estando en vuelo.
+(14) No se podrán transportar animales. Sin embargo, la UAEAC podrá autorizar el uso de UAS en tareas de agronomía en los que se utilicen cierto tipo de insectos vivos para el control de plagas.
+(15) No se podrán realizar operaciones autónomas, con excepción de aquellas autorizadas de conformidad con el numeral (12) anterior.
+(16) No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
+(17) No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
+(18) No se podrán realizar operaciones dentro de un radio de 1 km (0,6 NM) alrededor del perímetro de bases militares o de policía, cárceles, infraestructura crítica o de cualquier aeronave tripulada en operación.
+(19) No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
+(20) En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, una UA siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
+(b) Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada deberá contar con la aprobación por la UAEAC previa solicitud del explotador interesado, la cual deberá venir acompañada del respectivo análisis de riesgos.
+
+### Condiciones de operación
+
+(a) Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
+(b) El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
+(c) El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y la UA esté funcionando apropiadamente.
+(d) El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
+(e) El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS. Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema e incluirlo en el M/OM.
+(f) Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar la UA.
+(g) Si en el espacio aéreo donde esté operando una UA se encontrare otra UA, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
+(h) Si el operador evidencia que hay señales que interfieren con la operación del UAS, deberá interrumpirla inmediatamente.
+(i) El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
+(j) Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación UAS.
+
+### Condiciones técnicas
+
+(a) Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
+(1) Mantener sus elementos estructurales y sistemas de control de acuerdo con las prescripciones de su fabricante o constructor.
+(2) No deberá ser objeto de modificación o alteración en su configuración, a menos que esté aprobada expresamente por el fabricante o constructor.
+(3) Su sistema de control a distancia no deberá generar interferencia alguna con otros sistemas, aeronáuticos y no aeronáuticos.
+(4) Deberá contar con los manuales de operación y de mantenimiento expedidos por el fabricante o constructor, los cuales harán parte del M/OM propio del explotador.
+(5) Deberán contar con:
+(i) Sistema de piloto automático.
+(ii) GNSS (sistema de navegación basada en satélites).
+(iii) Sistema de lanzamiento, si lo requiere, y de recuperación (normal y de emergencia).
+(6) La UA deberá ser de un color que la haga fácilmente visible o contar con cintas adhesivas reflectivas o similares que permitan visualizarlo a distancia.
+(7) Además de la información propia del fabricante o constructor, deberá contar con una placa de identificación en la cual aparezcan de manera perfectamente legible los siguientes datos del explotador:
+(i) Nombre o razón social.
+(ii) Número consecutivo de inscripción ante la UAEAC.
+(iii) Dirección física de notificación (domicilio).
+(iv) Número telefónico de contacto.
+(8) Su MTOW no podrá exceder el que corresponde a su clase ni al especificado por el fabricante o constructor.
+(9) Si con el UAS habrán de realizarse operaciones nocturnas, la UA deberá contar con iluminación que permita visualizarla apropiadamente.
+(10) Si la UA será utilizada para realizar cualquier operación de transporte especialmente autorizado, el explotador deberá garantizar que el sistema de sujeción de la carga u objeto transportado es seguro.
+
+### Requisitos de operación
+
+(a) De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección 3.4. de este Apéndice, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la UAEAC.
+(b) El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el capítulo 5 de este Apéndice. No obstante, si la operación se efectúa dentro de las limitaciones previstas en el párrafo (a) de la sección 2.2. de este Apéndice para la Clase A, no requerirá de tal autorización.
+(c) El explotador deberá haber constituido, con antelación a la operación prevista, una caución o póliza de responsabilidad en los términos del inciso segundo del artículo 1901, en concordancia con los artículos 1827, 1835 numeral 1°, 1842 del Código del Comercio y demás normas pertinentes aplicables.
+(d) El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la UAEAC.
+Nota 1. – El Adjunto 1 de este Apéndice proporciona orientación sobre el contenido mínimo del M/OM UAS.
+Nota 2. – La UAEAC se reserva el derecho de verificar en cualquier momento la existencia, contenido y aplicación del M/OM UAS.
+(e) Previamente a cada operación, el explotador deberá haber realizado el respectivo análisis de riesgos con base en las reglas sobre sistemas de gestión de la seguridad operacional, de acuerdo con el tipo de actividades que realice.
+(f) El explotador deberá haber inscrito ante la UAEAC a todos y cada uno de los operadores (pilotos remotos o a distancia) que operarán sus UAS, de conformidad con lo dispuesto en el párrafo (c) de la sección 3.4. de este Apéndice.
+(g) Previamente al inicio de cualquier operación UAS, el operador responsable inspeccionará y se cerciorará de que la UA y su sistema de control se encuentre en condiciones aptas para un vuelo seguro.
+(h) En ningún caso el operador podrá acercar la aeronave a menos de cien metros (100 m) considerados vertical, horizontal o diagonalmente, de cualquier persona individualmente considerada, distinta del operador o del observador, o de cualquier predio o edificación sin contar con la autorización expresa de su propietario o morador, de manera que pudiera poner en riesgo su integridad física o vulnerar el derecho a la intimidad.
+(i) El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la UAEAC.
+(j) Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la UAEAC, el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
+(k) El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
+(l) El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con la sección 3.9. de este Apéndice.
+
+### Requisitos para los operadores
+
+Esto 
 
 ## Clase C
 
