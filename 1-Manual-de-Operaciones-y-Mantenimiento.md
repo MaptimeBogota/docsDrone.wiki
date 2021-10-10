@@ -24,19 +24,22 @@ De acuerdo al RAC 91 apéndice 13 adjunto 1, el Manual de Operación y Mantenimi
 
 ToDo
 
-* Definiciones y abreviaturas utilizadas
-* Vistas de la Aeronave
-* Información del explotador en la operación
-* Responsabilidades
-* Descripción técnica del UAS
-* Áreas de Operación
-* Riesgos y prevenciones
-* Procedimientos en todo momento: antes, durante y luego de las operaciones
-* Emergencias, accidentes, incidentes y otros
-* Manual de la Aeronave
 -----
-Información general y detallada de la empresa (explotadora) u operador (Piloto)
-- Características físicas y de funcionamiento detalladas del equipo o equipos que se utilizarán en las misiones.
+
+
+
+- Definiciones y abreviaturas utilizadas. Para capítulo 1.
+- Información general y detallada de la empresa (explotadora) u operador (Piloto). Para capítulo 5.
+- Información del explotador en la operación. Para capítulo 5.
+- Características físicas y de funcionamiento detalladas del equipo o equipos que se utilizarán en las misiones. Para capítulo 6.
+- Vistas de la Aeronave. Para capítulo 6.
+- Descripción técnica del UAS. Para capítulo 6.
+- Manual de la Aeronave. Para capítulo 6.
+- Responsabilidades. Para capítulo 7.
+- Áreas de Operación. Para capítulo 8 y 9.
+- Solicitud de permiso para la primera misión de vuelo. Para capítulo 9.
+- Procedimientos en todo momento: antes, durante y luego de las operaciones. Para capítulo 9.
+- Emergencias, accidentes, incidentes y otros. Para capítulo 10 y 13.
+- Riesgos y prevenciones. Para capítulo 12.
 - Características de seguridad del equipo (manejo de emergencias, entre otras), documentos de importación (si aplican).
 - Todos los procesos que se ejecutarán para garantizar eventuales comunicaciones con los miembros actuales del espacio aéreo en el país: torres de control, otras aeronaves, etc.
-- Solicitud de permiso para la primera misión de vuelo.
