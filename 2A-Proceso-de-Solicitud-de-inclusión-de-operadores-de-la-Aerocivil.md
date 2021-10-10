@@ -42,33 +42,37 @@ En este caso los datos del solicitante, o explotador son los mismos del operador
 
 Para poder registrarse en esta categoría se debe cumplir todas las siguientes limitaciones:
 
-La UA deberá tener un MTOW de hasta 25 kg.
-(2) La UA no deberá exceder, en su velocidad, de 50 MPH (44 kt u 80 km/h o 22 m/seg).
-(3) El operador deberá mantener la aeronave no tripulada en el alcance de línea de vista (VLOS) en un radio máximo de operación de 500 m horizontales durante todas las fases del vuelo. Si la pierde, deberá interrumpir inmediatamente la operación.
-(4) La operación no podrá efectuarse directamente sobre público, reuniones de personas al aire libre, aglomeraciones de edificios, ciudades u otras áreas pobladas o congestionadas.
-(5) La totalidad de la operación deberá llevarse a cabo solamente en horas diurnas, desde 15 minutos después de la salida del sol y hasta 15 minutos previos a la puesta del sol, en condiciones VMC y bajo reglas VFR. Sin embargo, podrán realizarse operaciones con UAS de Clase A en horas nocturnas siempre y cuando se haga en zonas despobladas y libres de obstáculos, y la UA cuente con iluminación que la haga fácilmente visible.
-Nota. – Como referencia, las horas de salida y puesta del sol con respecto a los aeródromos públicos se encuentran publicadas en la AIP Colombia.
-(6) Todo vuelo deberá efectuarse a una altura no superior de 400 ft (123 m AGL) sobre tierra o sobre agua.
-(7) Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del UAS.
-(8) La distancia mínima de las nubes respecto de la UA no podrá ser menor de 500 ft (150 m).
-(9) La operación solamente podrá realizarse dentro de espacio aéreo Clase G (no controlado).
-(10) No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
-(11) No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
-(12) No se podrán realizar actividades de aspersión (fumigación) aérea ni ningún otro trabajo aéreo especial diferente de la simple captura de imágenes, fijas o en movimiento.
-(13) No se podrán realizar operaciones de transporte de objetos de ningún tipo (p. ej., paquetería o Courier).
-(14) No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con estos.
-(15) No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la UAEAC sin contar con la previa autorización de la DSNA, dependencia que coordinará previamente con la AAAE cuando ello sea pertinente.
-(16) Una persona solamente podrá operar un UAS a la vez.
-(17) No deberá realizarse la operación desde un vehículo terrestre o acuático o aeronave en movimiento.
-(18) No deberá arrojarse objeto alguno desde la UA estando en vuelo.
-(19) No se podrán transportar animales.
-(20) No se podrán realizar operaciones autónomas.
-(21) No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
-(22) No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
-(23) No se podrán realizar operaciones dentro de un radio de 1 km (0,6 NM) alrededor del perímetro de bases militares o de policía, cárceles, infraestructura crítica o de cualquier aeronave tripulada en operación.
-(24) No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
-(25) En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, una UA siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
-(b) Con excepción de los numerales (21), (22), (23) y (24), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada hará que, sin consideración del MTOW de la aeronave no tripulada, sean exigibles los requisitos de operación y limitaciones establecidos para lo UAS de la Clase B en el capítulo 3 de este Apéndice.
+1. El drone deberá tener un MTOW de hasta 25 kg.
+2. El drone no deberá exceder, en su velocidad, de 50 MPH (44 kt u 80 km/h o 22 m/seg).
+3. El operador deberá mantener el drone en el alcance de línea de vista (VLOS) en un radio máximo de operación de 500 m horizontales durante todas las fases del vuelo.
+Si lo pierde, deberá interrumpir inmediatamente la operación.
+4. La operación no podrá efectuarse directamente sobre público, reuniones de personas al aire libre, aglomeraciones de edificios, ciudades u otras áreas pobladas o congestionadas.
+5. La totalidad de la operación deberá llevarse a cabo solamente en horas diurnas, desde 15 minutos después de la salida del sol y hasta 15 minutos previos a la puesta del sol, en condiciones VMC y bajo reglas VFR.
+Sin embargo, podrán realizarse operaciones con un drone de Clase A en horas nocturnas siempre y cuando se haga en zonas despobladas y libres de obstáculos, y el drone cuente con iluminación que la haga fácilmente visible.
+Nota: Como referencia, las horas de salida y puesta del sol con respecto a los aeródromos públicos se encuentran publicadas en la [AIP Colombia](https://www.aerocivil.gov.co/servicios-a-la-navegacion/servicio-de-informacion-aeronautica-ais/aip).
+6. Todo vuelo deberá efectuarse a una altura no superior de 400 ft (123 m AGL) sobre tierra o sobre agua.
+7. Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del drone.
+8. La distancia mínima de las nubes respecto del drone no podrá ser menor de 500 ft (150 m).
+9. La operación solamente podrá realizarse dentro de espacio aéreo Clase G (no controlado).
+10. No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
+11. No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
+12. No se podrán realizar actividades de aspersión (fumigación) aérea, ni ningún otro trabajo aéreo especial diferente de la simple captura de imágenes, fijas o en movimiento.
+13. No se podrán realizar operaciones de transporte de objetos de ningún tipo (p. ej., paquetería o Courier).
+14. No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con estos.
+15. No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) sin contar con la previa autorización de la [DSNA - Dirección de Servicios de la Navegación aérea](https://www.aerocivil.gov.co/servicios-a-la-navegacion/Gestion-de-los-Servicios-de-Transito-Aereo-ATS/Paginas/Direccion-de-Servicios-a-la-Navegacion-Aerea.aspx), dependencia que coordinará previamente con la [AAAE - Autoridad Aeronáutica de la Aviación de Estado](https://aaaes.fac.mil.co/) cuando ello sea pertinente.
+16. Una persona solamente podrá operar un drone a la vez.
+17. No deberá realizarse la operación desde un vehículo terrestre o acuático o aeronave en movimiento.
+18. No deberá arrojarse objeto alguno desde el drone estando en vuelo.
+19. No se podrán transportar animales.
+20. No se podrán realizar operaciones autónomas.
+21. No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
+22. No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
+23. No se podrán realizar operaciones dentro de un radio de 1 km (0,6 NM) alrededor del perímetro de bases militares o de policía, cárceles, infraestructura crítica o de cualquier aeronave tripulada en operación.
+24. No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
+25. En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, un drone siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
+
+Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
+Excepto las limitaciones 21, 22, 23 y 24 que nunca sin importar la categoría no se pueden realizar.
 
 * El drone deben tener un peso inferior a 250 gramos.
 * El vuelo se hará únicamente durante el día y en condiciones meteorológicas que permitan ver la aeronave en todo momento.
@@ -86,8 +90,6 @@ Nota. – Como referencia, las horas de salida y puesta del sol con respecto a l
 * No se hará una operación autónoma con el drones.
 * La operación del drone es solo para uso personal, como hobbie o recreacional.
 * No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
-
-Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
 
 ### Condiciones
 
