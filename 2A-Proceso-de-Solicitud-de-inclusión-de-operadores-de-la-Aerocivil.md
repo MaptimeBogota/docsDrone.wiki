@@ -57,7 +57,7 @@ Nota: Como referencia, las horas de salida y puesta del sol con respecto a los a
 10. No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
 11. No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
 12. No se podrán realizar actividades de aspersión (fumigación) aérea, ni ningún otro trabajo aéreo especial diferente de la simple captura de imágenes, fijas o en movimiento.
-13. No se podrán realizar operaciones de transporte de objetos de ningún tipo (p. ej., paquetería o Courier).
+13. No se podrán realizar operaciones de transporte de objetos de ningún tipo (por ejemplo, paquetería o courier).
 14. No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con estos.
 15. No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) sin contar con la previa autorización de la [DSNA - Dirección de Servicios de la Navegación aérea](https://www.aerocivil.gov.co/servicios-a-la-navegacion/Gestion-de-los-Servicios-de-Transito-Aereo-ATS/Paginas/Direccion-de-Servicios-a-la-Navegacion-Aerea.aspx), dependencia que coordinará previamente con la [AAAE - Autoridad Aeronáutica de la Aviación de Estado](https://aaaes.fac.mil.co/) cuando ello sea pertinente.
 16. Una persona solamente podrá operar un drone a la vez.
@@ -74,35 +74,27 @@ Nota: Como referencia, las horas de salida y puesta del sol con respecto a los a
 Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
 Excepto las limitaciones 21, 22, 23 y 24 que nunca sin importar la categoría no se pueden realizar.
 
-* El drone deben tener un peso inferior a 250 gramos.
+ToDo Lo siguiente va en el manual
+
 * El vuelo se hará únicamente durante el día y en condiciones meteorológicas que permitan ver la aeronave en todo momento.
-* La altura máxima permitida de vuelo es de 120 Metros.
-* La distancia máxima a la que se puede alejar el drone del operador o del lugar de despegue es de 750 metros horizontalmente.
-* El vuelo no se hará cerca o encima de:
-  * Personas.
-  * Edificios.
-  * Aeropuertos - 5 km a la redonda.
 * El vuelo no se realizará en zonas restringidas o prohibidas del espacio aéreo, ni en lugares sensibles: instalaciones militares, policiales, o centros carcelarios.
 * El vuelo no se hará en un radio de 1.8Km de cualquier lugar en el que se encuentre el presidente, vicepresidente u otras autoridades nacionales y extranjeras.
-* El vuelo no puede transportar animales.
-* El vuelo no puede arrojar objetos desde el aire.
-* El vuelo no se puede hacer cerca de cualquier aeronave tripulada.
-* No se hará una operación autónoma con el drones.
 * La operación del drone es solo para uso personal, como hobbie o recreacional.
 * No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
 
 ### Condiciones
 
-(a) Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
-(b) El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
-(c) El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y la UA esté funcionando apropiadamente.
-(d) El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
-(e) El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS. Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema.
-(f) Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar la UA.
-(g) Si en el espacio aéreo donde esté operando una UA se encontrare otra UA, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
-(h) Si el operador evidencia que hay señales que interfieren con la operación del UAS, deberá interrumpirla inmediatamente.
-(i) El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
-(j) Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación segura.
+1. Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
+2. El operador deberá cerciorarse de que cualquier persona que participe en la operación del drone se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
+3. El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y el drone esté funcionando apropiadamente.
+4. El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
+5. El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS.
+Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema.
+6. Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar el drone.
+7. Si en el espacio aéreo donde esté operando un drone se encontrare otro drone, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
+8. Si el operador evidencia que hay señales que interfieren con la operación del drone, deberá interrumpirla inmediatamente.
+9. El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
+10. Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación segura.
 
 ## Clase B
 
