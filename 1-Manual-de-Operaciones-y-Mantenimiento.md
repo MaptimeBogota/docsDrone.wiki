@@ -43,3 +43,11 @@ ToDo
 - Riesgos y prevenciones. Para capítulo 12.
 - Características de seguridad del equipo (manejo de emergencias, entre otras), documentos de importación (si aplican).
 - Todos los procesos que se ejecutarán para garantizar eventuales comunicaciones con los miembros actuales del espacio aéreo en el país: torres de control, otras aeronaves, etc.
+
+
+* El vuelo se hará únicamente durante el día y en condiciones meteorológicas que permitan ver la aeronave en todo momento.
+* El vuelo no se realizará en zonas restringidas o prohibidas del espacio aéreo, ni en lugares sensibles: instalaciones militares, policiales, o centros carcelarios.
+* El vuelo no se hará en un radio de 1.8Km de cualquier lugar en el que se encuentre el presidente, vicepresidente u otras autoridades nacionales y extranjeras.
+* La operación del drone es solo para uso personal, como hobbie o recreacional.
+* No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
+
