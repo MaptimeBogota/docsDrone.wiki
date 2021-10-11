@@ -51,3 +51,4 @@ ToDo
 * La operación del drone es solo para uso personal, como hobbie o recreacional.
 * No se permite uso comercial, profesional o similar que genere ingresos económicos al operador. 
 
+Las zonas de no vuelo en Bogotá están en el mapa: https://umap.openstreetmap.co/en/map/zonas-restringidas-de-vuelo-de-drones-en-bogota_3194
