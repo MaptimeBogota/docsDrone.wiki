@@ -229,7 +229,7 @@ Nota 2. La [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) se reserva el dere
 9. El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 10. Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
 11. El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
-12. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con la sección 3.9. de este Apéndice.
+12. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con los requisitos de mantenimiento.
 
 ### Requisitos para los operadores
 
