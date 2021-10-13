@@ -293,7 +293,7 @@ Nota. – El equipo adicional que tenga instalado el UA no deberá superar el MT
 
 Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
 A continuación se muestra la lista de documentos a enviar.
-Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.gov.co](mailto:inscripcionuas@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
+Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.gov.co](mailto:inscripcionuas@aerocivil.gov.co) con copia a [atencionalciudadano@aerocivil.gov.co](mailto:atencionalciudadano@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
 
 ## Clase A
 
