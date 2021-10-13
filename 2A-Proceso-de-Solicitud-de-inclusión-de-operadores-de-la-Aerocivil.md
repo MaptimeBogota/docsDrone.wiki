@@ -93,6 +93,8 @@ Si este parámetro no ha sido definido por el fabricante o constructor, el explo
 Se debe llenar un formulario con la siguiente información.
 Más adelante se muestra dónde están estos formularios.
 
+(RAC 91 Apéndice 13 Sección 3.4)
+
 Datos del explotador
 
 * Fecha de solicitud.
@@ -144,7 +146,7 @@ Datos de los operadores
 
 En este caso el explotador puede no ser el mismo operador / piloto.
 
-### Limitaciones
+### Limitaciones (RAC 91 Apéndice 13 Sección 3.2)
 
 La certificación de los pilotos requiere lo siguiente:
 
@@ -179,7 +181,7 @@ a. La operación de UAS de Clase B estará sujeta a las siguientes limitaciones:
 
 b. Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada deberá contar con la aprobación por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) previa solicitud del explotador interesado, la cual deberá venir acompañada del respectivo análisis de riesgos.
 
-### Condiciones de operación
+### Condiciones de operación (RAC 91 Apéndice 13 Sección 3.3)
 
 1. Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
 2. El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
@@ -192,7 +194,7 @@ b. Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda
 9. El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
 10. Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación UAS.
 
-### Condiciones técnicas
+### Condiciones técnicas (RAC 91 Apéndice 13 Sección 3.5)
 
 a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 
@@ -214,7 +216,7 @@ a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 9. Si con el UAS habrán de realizarse operaciones nocturnas, la UA deberá contar con iluminación que permita visualizarla apropiadamente.
 10. Si la UA será utilizada para realizar cualquier operación de transporte especialmente autorizado, el explotador deberá garantizar que el sistema de sujeción de la carga u objeto transportado es seguro.
 
-### Requisitos de operación
+### Requisitos de operación (RAC 91 Apéndice 13 Sección 3.6)
 
 1. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección de inscripción para la clase B, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 2. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el sección de solicitud de vuelo. No obstante, si la operación se efectúa dentro de las limitaciones previstas en la Clase A, no requerirá de tal autorización.
@@ -231,9 +233,9 @@ Nota 2. La [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) se reserva el dere
 11. El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
 12. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con los requisitos de mantenimiento.
 
-### Requisitos para los operadores
+### Requisitos para los operadores (RAC 91 Apéndice 13 Sección 3.7)
 
-Esto 
+Esto se explica en la sección "Requerimientos para el piloto de clase B o C".
 
 ## Clase C
 
@@ -314,7 +316,7 @@ Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.g
 * Copia del documento de identidad de cada piloto.
 * Certificado del curso de operador UAS de cada piloto.
 
-# Requerimientos para el piloto de clase B o C
+# Requerimientos para el piloto de clase B o C (RAC 91 Apéndice 13 Sección 3.7)
 
 Para poder volar en la clase B o C el piloto debe cumplir con lo siguiente (Tomado de la norma):
 
