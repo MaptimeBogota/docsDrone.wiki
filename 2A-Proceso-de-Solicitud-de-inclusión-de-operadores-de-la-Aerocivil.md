@@ -217,7 +217,7 @@ a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 ### Requisitos de operación
 
 1. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección de inscripción para la clase B, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
-2. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el capítulo 5 de este Apéndice. No obstante, si la operación se efectúa dentro de las limitaciones previstas en el párrafo (a) de la sección 2.2. de este Apéndice para la Clase A, no requerirá de tal autorización.
+2. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el sección de solicitud de vuelo. No obstante, si la operación se efectúa dentro de las limitaciones previstas en la Clase A, no requerirá de tal autorización.
 3. El explotador deberá haber constituido, con antelación a la operación prevista, una caución o póliza de responsabilidad en los términos del inciso segundo del artículo 1901, en concordancia con los artículos 1827, 1835 numeral 1°, 1842 del Código del Comercio y demás normas pertinentes aplicables.
 4. El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 Nota 1: El Adjunto 1 de este Apéndice proporciona orientación sobre el contenido mínimo del M/OM UAS.
