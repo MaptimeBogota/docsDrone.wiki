@@ -181,16 +181,16 @@ b. Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda
 
 ### Condiciones de operación
 
-a. Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
-b. El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
-c. El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y la UA esté funcionando apropiadamente.
-d. El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
-e. El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS. Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema e incluirlo en el M/OM.
-f. Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar la UA.
-g. Si en el espacio aéreo donde esté operando una UA se encontrare otra UA, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
-h. Si el operador evidencia que hay señales que interfieren con la operación del UAS, deberá interrumpirla inmediatamente.
-i. El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
-j. Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación UAS.
+1. Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
+2. El operador deberá cerciorarse de que cualquier persona que participe en la operación UAS se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
+3. El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y la UA esté funcionando apropiadamente.
+4. El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
+5. El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS. Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema e incluirlo en el M/OM.
+6. Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar la UA.
+7. Si en el espacio aéreo donde esté operando una UA se encontrare otra UA, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
+8. Si el operador evidencia que hay señales que interfieren con la operación del UAS, deberá interrumpirla inmediatamente.
+9. El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
+10. Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación UAS.
 
 ### Condiciones técnicas
 
@@ -216,20 +216,20 @@ a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 
 ### Requisitos de operación
 
-a. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección 3.4. de este Apéndice, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
-b. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el capítulo 5 de este Apéndice. No obstante, si la operación se efectúa dentro de las limitaciones previstas en el párrafo (a) de la sección 2.2. de este Apéndice para la Clase A, no requerirá de tal autorización.
-c. El explotador deberá haber constituido, con antelación a la operación prevista, una caución o póliza de responsabilidad en los términos del inciso segundo del artículo 1901, en concordancia con los artículos 1827, 1835 numeral 1°, 1842 del Código del Comercio y demás normas pertinentes aplicables.
-d. El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
+1. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección 3.4. de este Apéndice, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
+2. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el capítulo 5 de este Apéndice. No obstante, si la operación se efectúa dentro de las limitaciones previstas en el párrafo (a) de la sección 2.2. de este Apéndice para la Clase A, no requerirá de tal autorización.
+3. El explotador deberá haber constituido, con antelación a la operación prevista, una caución o póliza de responsabilidad en los términos del inciso segundo del artículo 1901, en concordancia con los artículos 1827, 1835 numeral 1°, 1842 del Código del Comercio y demás normas pertinentes aplicables.
+4. El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 Nota 1: El Adjunto 1 de este Apéndice proporciona orientación sobre el contenido mínimo del M/OM UAS.
 Nota 2. La [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) se reserva el derecho de verificar en cualquier momento la existencia, contenido y aplicación del M/OM UAS.
-e. Previamente a cada operación, el explotador deberá haber realizado el respectivo análisis de riesgos con base en las reglas sobre sistemas de gestión de la seguridad operacional, de acuerdo con el tipo de actividades que realice.
-f. El explotador deberá haber inscrito ante la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) a todos y cada uno de los operadores (pilotos remotos o a distancia) que operarán sus UAS, de conformidad con lo dispuesto en el párrafo (c) de la sección 3.4. de este Apéndice.
-g. Previamente al inicio de cualquier operación UAS, el operador responsable inspeccionará y se cerciorará de que la UA y su sistema de control se encuentre en condiciones aptas para un vuelo seguro.
-h. En ningún caso el operador podrá acercar la aeronave a menos de cien metros (100 m) considerados vertical, horizontal o diagonalmente, de cualquier persona individualmente considerada, distinta del operador o del observador, o de cualquier predio o edificación sin contar con la autorización expresa de su propietario o morador, de manera que pudiera poner en riesgo su integridad física o vulnerar el derecho a la intimidad.
-i. El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
-j. Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
-k. El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
-l. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con la sección 3.9. de este Apéndice.
+5. Previamente a cada operación, el explotador deberá haber realizado el respectivo análisis de riesgos con base en las reglas sobre sistemas de gestión de la seguridad operacional, de acuerdo con el tipo de actividades que realice.
+6. El explotador deberá haber inscrito ante la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) a todos y cada uno de los operadores (pilotos remotos o a distancia) que operarán sus UAS, de conformidad con lo dispuesto en el párrafo (c) de la sección 3.4. de este Apéndice.
+7. Previamente al inicio de cualquier operación UAS, el operador responsable inspeccionará y se cerciorará de que la UA y su sistema de control se encuentre en condiciones aptas para un vuelo seguro.
+8. En ningún caso el operador podrá acercar la aeronave a menos de cien metros (100 m) considerados vertical, horizontal o diagonalmente, de cualquier persona individualmente considerada, distinta del operador o del observador, o de cualquier predio o edificación sin contar con la autorización expresa de su propietario o morador, de manera que pudiera poner en riesgo su integridad física o vulnerar el derecho a la intimidad.
+9. El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
+10. Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
+11. El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
+12. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con la sección 3.9. de este Apéndice.
 
 ### Requisitos para los operadores
 
