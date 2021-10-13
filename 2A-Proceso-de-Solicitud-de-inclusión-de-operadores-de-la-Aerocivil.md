@@ -164,12 +164,12 @@ a. La operación de UAS de Clase B estará sujeta a las siguientes limitaciones:
 6. La distancia mínima de las nubes respecto de la UA no podrá ser menor de 500 ft (150 m).
 7. No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
 8. No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
-9. Cualquier operación aérea que implique trabajos aéreos especiales diferentes de la simple captura de imágenes, fijas o en movimiento, requerirá de permiso especial de la UAEAC.
+9. Cualquier operación aérea que implique trabajos aéreos especiales diferentes de la simple captura de imágenes, fijas o en movimiento, requerirá de permiso especial de la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 10. No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con ellos.
-11. No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la UAEAC sin contar con la previa autorización de la DSNA, dependencia que coordinará previamente con la AAAE cuando ello sea pertinente.
-12. Una persona solamente podrá operar un UAS a la vez, excepto para los casos en que la UAEAC autorice operaciones tipo enjambre.
+11. No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) sin contar con la previa autorización de la DSNA, dependencia que coordinará previamente con la AAAE cuando ello sea pertinente.
+12. Una persona solamente podrá operar un UAS a la vez, excepto para los casos en que la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) autorice operaciones tipo enjambre.
 13. Excepto cuando se trate de operaciones de aspersión agrícola debidamente autorizadas, no deberá arrojarse objeto alguno desde la UA estando en vuelo.
-14. No se podrán transportar animales. Sin embargo, la UAEAC podrá autorizar el uso de UAS en tareas de agronomía en los que se utilicen cierto tipo de insectos vivos para el control de plagas.
+14. No se podrán transportar animales. Sin embargo, la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) podrá autorizar el uso de UAS en tareas de agronomía en los que se utilicen cierto tipo de insectos vivos para el control de plagas.
 15. No se podrán realizar operaciones autónomas, con excepción de aquellas autorizadas de conformidad con el numeral (12) anterior.
 16. No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
 17. No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
@@ -177,7 +177,7 @@ a. La operación de UAS de Clase B estará sujeta a las siguientes limitaciones:
 19. No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
 20. En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, una UA siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
 
-b. Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada deberá contar con la aprobación por la UAEAC previa solicitud del explotador interesado, la cual deberá venir acompañada del respectivo análisis de riesgos.
+b. Con excepción de lo especificado los numerales (16), (17), (18) y (19), toda desviación de las limitaciones dispuestas en el párrafo (a) anterior de esta sección que pudiera ser requerida por el explotador para llevar a cabo una operación determinada deberá contar con la aprobación por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) previa solicitud del explotador interesado, la cual deberá venir acompañada del respectivo análisis de riesgos.
 
 ### Condiciones de operación
 
@@ -207,7 +207,7 @@ a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 6. La UA deberá ser de un color que la haga fácilmente visible o contar con cintas adhesivas reflectivas o similares que permitan visualizarlo a distancia.
 7. Además de la información propia del fabricante o constructor, deberá contar con una placa de identificación en la cual aparezcan de manera perfectamente legible los siguientes datos del explotador:
     i. Nombre o razón social.
-    ii. Número consecutivo de inscripción ante la UAEAC.
+    ii. Número consecutivo de inscripción ante la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
     iii. Dirección física de notificación (domicilio).
     iv. Número telefónico de contacto.
 8. Su MTOW no podrá exceder el que corresponde a su clase ni al especificado por el fabricante o constructor.
@@ -216,18 +216,18 @@ a. Los UAS de Clase B deberán cumplir las siguientes condiciones técnicas:
 
 ### Requisitos de operación
 
-a. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección 3.4. de este Apéndice, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la UAEAC.
+a. De acuerdo con lo dispuesto en los párrafos (a) y (b) de la sección 3.4. de este Apéndice, el propietario o explotador del UAS deberá encontrarse inscrito en la base de datos que lleva la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 b. El explotador deberá solicitar y obtener, previamente a la ejecución de la operación, autorización para la realización del vuelo propuesto, de acuerdo con lo dispuesto en el capítulo 5 de este Apéndice. No obstante, si la operación se efectúa dentro de las limitaciones previstas en el párrafo (a) de la sección 2.2. de este Apéndice para la Clase A, no requerirá de tal autorización.
 c. El explotador deberá haber constituido, con antelación a la operación prevista, una caución o póliza de responsabilidad en los términos del inciso segundo del artículo 1901, en concordancia con los artículos 1827, 1835 numeral 1°, 1842 del Código del Comercio y demás normas pertinentes aplicables.
-d. El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la UAEAC.
+d. El explotador deberá contar con su propio manual de operación y mantenimiento (M/OM), al cual deberán ajustarse siempre todas sus operaciones. Este documento no requerirá de aprobación por parte de la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
 Nota 1: El Adjunto 1 de este Apéndice proporciona orientación sobre el contenido mínimo del M/OM UAS.
-Nota 2. La UAEAC se reserva el derecho de verificar en cualquier momento la existencia, contenido y aplicación del M/OM UAS.
+Nota 2. La [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) se reserva el derecho de verificar en cualquier momento la existencia, contenido y aplicación del M/OM UAS.
 e. Previamente a cada operación, el explotador deberá haber realizado el respectivo análisis de riesgos con base en las reglas sobre sistemas de gestión de la seguridad operacional, de acuerdo con el tipo de actividades que realice.
-f. El explotador deberá haber inscrito ante la UAEAC a todos y cada uno de los operadores (pilotos remotos o a distancia) que operarán sus UAS, de conformidad con lo dispuesto en el párrafo (c) de la sección 3.4. de este Apéndice.
+f. El explotador deberá haber inscrito ante la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) a todos y cada uno de los operadores (pilotos remotos o a distancia) que operarán sus UAS, de conformidad con lo dispuesto en el párrafo (c) de la sección 3.4. de este Apéndice.
 g. Previamente al inicio de cualquier operación UAS, el operador responsable inspeccionará y se cerciorará de que la UA y su sistema de control se encuentre en condiciones aptas para un vuelo seguro.
 h. En ningún caso el operador podrá acercar la aeronave a menos de cien metros (100 m) considerados vertical, horizontal o diagonalmente, de cualquier persona individualmente considerada, distinta del operador o del observador, o de cualquier predio o edificación sin contar con la autorización expresa de su propietario o morador, de manera que pudiera poner en riesgo su integridad física o vulnerar el derecho a la intimidad.
-i. El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la UAEAC.
-j. Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la UAEAC, el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
+i. El explotador y el operador deberán dar cumplimiento a las restricciones o requisitos adicionales que, en relación con el tipo de operación para la cual solicitó la autorización, pueda establecer la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/).
+j. Cuando la operación propuesta se realice en espacio aéreo controlado, previamente autorizada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), el operador deberá llevar consigo un equipo receptor de radio VHF portátil de banda aérea, con el fin de mantener escucha de las comunicaciones aeronáuticas correspondientes a los servicios de tránsito aéreo de dicho espacio.
 k. El explotador deberá establecer en su M/MO UAS estipulaciones tendientes a evitar situaciones de fatiga en sus operadores durante la operación, teniendo en cuenta que el operador no conduzca operaciones durante un período de servicio superior a diez (10) horas dentro de un período de veinticuatro (24) horas, independientemente del tiempo de vuelo efectivo del aparato.
 l. El explotador deberá efectuar las tareas de mantenimiento prescritas por el fabricante o constructor del UAS, las cuales harán parte del M/OM UAS, de acuerdo con la sección 3.9. de este Apéndice.
 
@@ -319,7 +319,7 @@ Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.g
 Para poder volar en la clase B o C el piloto debe cumplir con lo siguiente (Tomado de la norma):
 
 * Ser mayor de 18 años.
-* Demostrar que realizó y aprobó un curso teórico, certificado por un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programa de ingeniería aeronáutica o aeroespacial y programa de educación continuada en UAS o RPAS, de, por lo menos, 60 horas, a través del cual haya recibido capacitación acerca de:
+* Demostrar que realizó y aprobó un curso teórico, certificado por un centro de instrucción aeronáutica, aeroclub escuela autorizados por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), o institución de educación superior que posea facultad de ingeniería con programa de ingeniería aeronáutica o aeroespacial y programa de educación continuada en UAS o RPAS, de, por lo menos, 60 horas, a través del cual haya recibido capacitación acerca de:
   * Derecho aéreo.
     * Las disposiciones y regulaciones aéreas pertinentes a la operación UAS contenidas en este Apéndice y en los Reglamentos Aeronáuticos de Colombia.
     * Las reglas del aire (reglas generales de vuelo).
@@ -359,6 +359,6 @@ Para poder volar en la clase B o C el piloto debe cumplir con lo siguiente (Toma
     * Equipamiento.
     * Sistemas de control.
     * Sistemas de seguridad.
-* Demostrar que realizó y aprobó un curso práctico en un centro de instrucción aeronáutica, aeroclub escuela autorizados por la UAEAC, o institución de educación superior que posea facultad de ingeniería con programas en ingeniería aeronáutica o aeroespacial y con un programa de educación continuada en UAS o RPAS, a través del cual haya obtenido experiencia de, por lo menos, diez (10) horas de vuelo que incluyan, al menos, cuarenta (40) aterrizajes o recuperaciones, y diez (10) horas de simulador UAS, y entrenamiento específico acerca de:
+* Demostrar que realizó y aprobó un curso práctico en un centro de instrucción aeronáutica, aeroclub escuela autorizados por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/), o institución de educación superior que posea facultad de ingeniería con programas en ingeniería aeronáutica o aeroespacial y con un programa de educación continuada en UAS o RPAS, a través del cual haya obtenido experiencia de, por lo menos, diez (10) horas de vuelo que incluyan, al menos, cuarenta (40) aterrizajes o recuperaciones, y diez (10) horas de simulador UAS, y entrenamiento específico acerca de:
    * El conocimiento de la UA específica que vaya a operar junto con su equipo de control, capacidades, limitaciones, velocidades, software asociado, etc.
    * Los procedimientos normales, de emergencia y dispositivos de seguridad disponibles.
