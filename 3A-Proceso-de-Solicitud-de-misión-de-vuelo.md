@@ -58,6 +58,19 @@ El formato oficial tiene estos problemas:
 * Protocolos de emergencias: ToDo
 * Manejo de incidentes o accidentes: ToDo
 
+0 Vídeo y fotografía
+0 Vigilancia
+0 Teledetección
+0 Aspersión
+0 SAR / Emergencias
+0 Publicidad
+0 Vuelo de prueba / mantenimiento
+0 Envíos (Transporte de carga)
+0 Prensa
+0 Enjambre
+0 Nocturnos
+0 Otros (experimentales, etc.)
+
 
 Artículos de la póliza
 1827, 1835, 1842 y 1900 del Código de Comercio.
