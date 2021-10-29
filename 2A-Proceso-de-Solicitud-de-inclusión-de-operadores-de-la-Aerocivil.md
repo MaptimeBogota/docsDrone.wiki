@@ -256,9 +256,9 @@ Los formularios siguen las directrices de la norma (Resolución 04201 de 27 de d
 
 Los [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos) adaptados de este proyecto son:
 
-* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseA.docx)
-* [Clase B](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseB.docx)
-* [Clase C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoClaseC.docx)
+* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoRegistroClaseA.docx)
+* [Clase B](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoRegistroClaseB.docx)
+* [Clase C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoRegistroClaseC.docx)
 
 La ventaja de usar los formatos de este proyecto es que son en Word, lo cual permite su fácil modificación.
 Por otro lado, el formato base tiene campo para un solo drone y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
