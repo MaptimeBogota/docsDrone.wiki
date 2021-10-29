@@ -23,14 +23,15 @@ Además, tiene una última hoja de comentarios internos que no aplica.
 
 El [formato](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos) adaptado de este proyecto es:
 
-* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoVuelo.docx)
+* [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoSolicitudVuelo.docx)
 
 La ventaja de usar el formato de este proyecto es que su formato en Word, lo cual permite su fácil modificación.
 Por otro lado, el formato base tiene campo para un solo drone y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
 
 ## Diligenciamiento
 
-
+Artículos de la póliza
+1827, 1835, 1842 y 1900 del Código de Comercio.
 
 * Seguro.
   * Zurich, La Provisora o Mapfre.
