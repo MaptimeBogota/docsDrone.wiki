@@ -8,3 +8,15 @@ Ahí se puede ver:
 * Foto del serial del drone.
 * Placa del drone.
 * Certificado del curso de drone ante APD.
+
+El mensaje por correo electrónico puede ser tan simple como:
+
+> Buenos dias,
+>
+>Me permito enviar el formulario diligenciado más los documentos anexos para la inscripción como explotador y operador de UAS.
+>
+>Quedo atento a cualquier comentario al respecto.
+>
+>Cordialmente, 
+>
+>Andres Gomez
