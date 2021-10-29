@@ -9,7 +9,7 @@ Ahí se puede ver:
 * Placa del drone.
 * Certificado del curso de drone ante APD.
 
-El mensaje por correo electrónico puede ser tan simple como:
+El mensaje por correo electrónico puede ser tan simple como lo siguiente. Recuerda adjuntar todos los documentos.
 
 > Buenos dias,
 >
