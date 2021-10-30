@@ -129,15 +129,22 @@ Después, se describe si la operación es en un radio con respecto al centro de 
 Para esto, toca listar los puntos principales, indicando su ubicación en coordenadas geográficas con formato grado decimal (4.000000, -74.000000, y no 4°00´00´´N, 74°00´00´´W), además de indicar si con respecto a ese punto es un radio, área o tramo.
 Aquí se puede indicar la distancia entre cada tramo.
 
-***
+# Archivo KMZ / KML
+
+ToDo
+Qué es?
+Cómo crearlo?
+Qué se incluye? Área, polígono o tramo donde se efectuará la operación
+
+# Análisis de riesgo
+
+ToDo 
+la forma de mitigación de los riesgos en cada escenario
+Para cada área de operación se debe crear un procedimiento.
 
 * Medidas de seguridad: (Descripción de los elementos de seguridad a tener en cuenta antes, durante y después del vuelo)
 * Protocolos de emergencias: ToDo
 * Manejo de incidentes o accidentes: ToDo
-
-
-
-Declaración que establezca que el(los) dispositivo(s) UAS se encuentran en condiciones técnicas apropiadas para la operación propuesta en condiciones seguras.
 
 
 # Autorización de los propietarios
@@ -149,27 +156,41 @@ Aquí tenemos un [formato de autorización](https://github.com/MaptimeBogota/doc
 
 # Póliza de seguros
 
-Para poder realizar el vuelo, se requiere una póliza de seguros de acuerdo a lo descrito en los siguientes artículos del Código de Comercio.
+Para poder realizar el vuelo, se requiere una póliza de seguros de acuerdo a lo descrito en los siguientes artículos del Código de Comercio:
+
+## Código de Comercio de Colombia
+
+* ARTÍCULO 1825. <OBLIGACIÓN DEL PROPIETARIO A PERMITIR SEÑALAMIENTO DE OBSTACULOS>. Todo propietario de un inmueble está en la obligación de permitir el señalamiento de los obstáculos que podrían constituir un peligro para la circulación aérea a juicio de la autoridad aeronáutica. La instalación y funcionamiento de las marcas, señales o luces correrán a cargo del explotador del aeropuerto, salvo respecto de los obstáculos levantados con posterioridad al permiso de operación del aeródromo, que correrán a cargo de propietario del obstáculo.
+* ARTÍCULO 1835. <LIMITE EN LA INDEMNIZACIÓN POR DAÑOS A TERCEROS EN LA SUPERFICIE>. La indemnización por daños a terceros en la superficie no excederá, por aeronave y accidente, de:
+
+1. Treinta y tres mil trescientos treinta y tres gramos de oro puro, para las aeronaves cuyo peso no exceda de mil kilogramos.
+2. Treinta y tres mil trescientos treinta y tres gramos de oro puro, más veintiséis gramos de oro puro con sesenta y seis centigramos, por kilogramo que pase de los mil, para aeronaves que pesen más de mil y no excedan de seis mil kilogramos.
+3. Ciento sesenta y seis mil seiscientos treinta y tres gramos de oro, más dieciséis gramos con sesenta y seis centigramos de oro puro por kilogramo que pase de los seis mil kilogramos para aeronaves que no excedan de veinte mil kilogramos.
+4. Trescientos noventa y nueve mil ochocientos setenta y tres gramos de oro puro, más diez gramos de oro puro por kilogramo que pase de los veinte mil kilogramos, para aeronaves que pesen más de veinte mil y no excedan de cincuenta mil kilogramos, y
+5. Seiscientos noventa y nueve mil ochocientos setenta y tres gramos de oro puro, más seis gramos con sesenta y seis centigramos por kilogramo que pase de los cincuenta mil kilogramos, para aeronaves que pesen más de cincuenta mil kilogramos.
+* La indemnización en caso de muerte o lesiones no excederá de treinta y tres mil trescientos treinta y tres gramos de oro puro por persona fallecida o persona lesionada.
 Artículos de la póliza
-1827, 1835, 1842 y 1900 del Código de Comercio.
+* ARTÍCULO 1842. <RESPONSABILIDAD DEL EXPLOTADOR QUE CAUSE ABORDAJE>. El explotador que cause un abordaje será responsable de la muerte, lesiones o retrasos causados a personas a bordo de otras aeronaves y de la destrucción, pérdida, daños, retrasos o perjuicios a dichas aeronaves y a los bienes a bordo de las mismas, de conformidad con los artículos 1834 y 1839.
+* ARTÍCULO 1900. <OBLIGACIONES DE LA EMPRESA DE TRANSPORTE PÚBLICO A CAUCIONAR LA RESPONSABILIDAD CIVIL>. Las empresas de transporte público quedan obligadas a caucionar la responsabilidad civil de que tratan los capítulos VI, VII y XII mediante:
+
+1. Contrato de seguro.
+2. Garantía otorgada por entidad bancaria, o
+3. Depósito en efectivo o valores negociables en la bolsa.
+
+* Dichas cauciones o el seguro se constituirán por una cantidad mínima equivalente a los límites de responsabilidad establecidos en el presente Código.
+La caución se puede tomar por el cincuenta por ciento de la capacidad total de la aeronave, sin que esto signifique que se altera el límite de la responsabilidad por cada pasajero.
+Las empresas extranjeras que operen en Colombia deberán constituir caución por una suma no inferior a los límites establecidos en los convenios internacionales o, en su defecto, a lo estatuido en el presente Código.
+
+## Aseguradoras
 
 En Colombia es difícil encontrar aseguradoras que ofrezcan este servicio.
+Hemos visto que las siguientes ofrecen servicios de este tipo:
 
+* [Zurich](https://www.zurichseguros.com.co/-/media/project/zwp/colombia/docs/clausulados/clausulado-drones-uav001.pdf).
+* [La Previsora](https://www.previsora.gov.co/content/p%C3%B3liza-de-aviaci%C3%B3n).
+* [Mapfre](https://www.mapfre.com.co/seguros-especializados/seguro-aviacion/).
 
-* Seguro.
-  * Zurich, La Provisora o Mapfre.
- Incluir certificado de pago de la póliza emitido por la aseguradora.
-
-Archivo KMZ / KML
-
-Qué es?
-Cómo crearlo?
-Qué se incluye? Área, polígono o tramo donde se efectuará la operación
-
-
-Análisis de riesgo
-la forma de mitigación de los riesgos en cada escenario
-Para cada área de operación se debe crear un procedimiento.
+Una vez hemos contratado el seguro, debemos anexar el certificado de pago de la póliza emitido por la aseguradora.
 
 # Presentación de documentos
 
