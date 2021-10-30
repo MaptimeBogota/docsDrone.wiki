@@ -10,6 +10,8 @@ Y eventualmente, la autorización del propietario para hacer el vuelo, cuando se
 
 * [Autorización propietario](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/AutorizacionPropietario.docx)
 
+Además, se debe generar un archivo KML del vuelo, e incluir copia de la poliza de seguros de responsabilidad ante terceros.
+
 ***
 
 Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.gov.co](mailto:inscripcionuas@aerocivil.gov.co) con copia a [atencionalciudadano@aerocivil.gov.co](mailto:atencionalciudadano@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
