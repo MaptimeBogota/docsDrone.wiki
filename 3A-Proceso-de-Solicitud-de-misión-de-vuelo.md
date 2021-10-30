@@ -100,5 +100,10 @@ Análisis de riesgo
 la forma de mitigación de los riesgos en cada escenario
 Para cada área de operación se debe crear un procedimiento.
 
+# Presentación de documentos
 
-En la resolución del ministerio de transporte indica explícitamente la dirección de correo autorizacionesuas@aerocivil.gov.co, sin embargo esta no funciona y se debe usar atencionalciudadano@aerocivil.gov.co
+Como parte del proceso de solicitud es necesario adjuntar unos documentos, los cuales ya se han explicado anteriormente.
+A continuación se muestra la lista de documentos a enviar.
+Una vez preparados los documentos se pueden enviar a [autorizacionesuas@aerocivil.gov.co](mailto:autorizacionesuas@aerocivil.gov.co) con copia a [atencionalciudadano@aerocivil.gov.co](mailto:atencionalciudadano@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
+
+(En la resolución del Ministerio de Transporte, se especifica explícitamente la dirección de correo autorizacionesuas@aerocivil.gov.co, sin embargo, esta no funciona y se debe enviar a atencionalciudadano@aerocivil.gov.co).
