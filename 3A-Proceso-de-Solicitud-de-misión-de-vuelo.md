@@ -1,4 +1,4 @@
-Después de que realices los pasos de esta página, y haber sido aprobados los documentos por la Aerocivil, podrás hacer tu vuelo de drone.
+Después de que realices los pasos de esta página, y haber sido aprobados los documentos por la Aerocivil, podrás hacer tu vuelo de dron.
 La primera vez que lo hagas puede ser más complicado, ya que te revisarán los documentos con más detalle.
 Los vuelos subsiguientes serán más fáciles y el proceso comenzará a ser repetitivo.
 
@@ -32,7 +32,7 @@ El formato oficial tiene estos problemas:
 
 * No es un formato editable en modo digital, solo a mano. O toca volver a escribirlo, como este proyecto lo hizo, donde lo transcribió en Word para permitir su diligenciamiento.
 * Tiene uno intensivo de mayúsculas, inclusive en palabras que no son nombres propios, por lo tanto tiene mala ortografía.
-* Incluye partes de la normatividad que hace más largo el formulario. En cierta forma es irrevelanta.
+* Incluye partes de la normatividad que hace más largo el formulario. En cierta forma es irrevelante.
 * Tiene espacios fijos para la cantidad de drones y de pilotos. Si se requieren más no es fácil extenderlo.
 * Hace referencia a empresas como explotador. Sin embargo, la inscripción de explotador puede ser una persona natural.
 * Los formatos de fechas que manejan no son estándar a lo largo del formulario.
@@ -46,6 +46,8 @@ El formato oficial tiene estos problemas:
 
 ## Diligenciamiento
 
+El formato oficial comienzo con una tabla que indica el tipo de vuelo que se va a hacer.
+Sin embargo, esto también está en la descripción del vuelo.
 
 * Lugar: (incluyendo municipio, departamento)
 * Coordenadas: (latitud y longitud de inicio de operación)
