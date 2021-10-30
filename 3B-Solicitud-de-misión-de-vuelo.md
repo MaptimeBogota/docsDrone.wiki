@@ -1,4 +1,4 @@
-Esta página tiene el link al formulario que hay que llenar para la solicitud de vuelo.
+Esta página tiene el link al formulario que hay que llenar para la solicitud de vuelo en clase B o C.
 
 * [FSO](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoSolicitudVuelo.docx)
 
