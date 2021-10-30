@@ -1,7 +1,14 @@
-En esta página se lista el formulario que hay que llenar para la solicitud de vuelo.
+Esta página tiene el link al formulario que hay que llenar para la solicitud de vuelo.
 
+* [FSO](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoSolicitudVuelo.docx)
 
-Además, hay que llenar una matriz de riesgo.
+Además, hay se debe llenar una matriz de riesgos.
+
+* [Matriz de riesgos](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/MatrizDeRiesgos.xlsx)
+
+Y eventualmente, la autorización del propietario para hacer el vuelo, cuando se vuela cerca de inmuebles.
+
+* [Autorización propietario](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/AutorizacionPropietario.docx)
 
 ***
 
