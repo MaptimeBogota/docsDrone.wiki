@@ -14,4 +14,4 @@ Además, se debe generar un archivo KML del vuelo, e incluir copia de la póliza
 
 ***
 
-Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.gov.co](mailto:inscripcionuas@aerocivil.gov.co) con copia a [atencionalciudadano@aerocivil.gov.co](mailto:atencionalciudadano@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
+Una vez preparados los documentos se pueden enviar a [autorizacionesuas@aerocivil.gov.co](mailto:autorizacionesuas@aerocivil.gov.co) con copia a [atencionalciudadano@aerocivil.gov.co](mailto:atencionalciudadano@aerocivil.gov.co) o enviarlos físicamente en la Aerocivil - Avenida Eldorado # 103-15, Edificio Central Aerocivil, Bogotá, Colombia.
