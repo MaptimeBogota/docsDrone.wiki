@@ -36,23 +36,23 @@ Datos de los drones
   * Número telefónico de contacto.
 
 En el formulario original de la Aerocivil, tan solo es necesario llenar la primera hoja, ya que es la que corresponde a la Clase A.
-En este caso los datos del solicitante, o explotador son los mismos del operador del drone (piloto).
+En este caso los datos del solicitante, o explotador son los mismos del operador del dron (piloto).
 
 ### Limitaciones
 
 Para poder registrarse en esta categoría se debe cumplir todas las siguientes limitaciones:
 
-1. El drone deberá tener un MTOW de hasta 25 kg.
-2. El drone no deberá exceder, en su velocidad, de 50 MPH (44 kt u 80 km/h o 22 m/seg).
-3. El operador deberá mantener el drone en el alcance de línea de vista (VLOS) en un radio máximo de operación de 500 m horizontales durante todas las fases del vuelo.
+1. El dron deberá tener un MTOW de hasta 25 kg.
+2. El dron no deberá exceder, en su velocidad, de 50 MPH (44 kt u 80 km/h o 22 m/seg).
+3. El operador deberá mantener el dron en el alcance de línea de vista (VLOS) en un radio máximo de operación de 500 m horizontales durante todas las fases del vuelo.
 Si lo pierde, deberá interrumpir inmediatamente la operación.
 4. La operación no podrá efectuarse directamente sobre público, reuniones de personas al aire libre, aglomeraciones de edificios, ciudades u otras áreas pobladas o congestionadas.
 5. La totalidad de la operación deberá llevarse a cabo solamente en horas diurnas, desde 15 minutos después de la salida del sol y hasta 15 minutos previos a la puesta del sol, en condiciones VMC y bajo reglas VFR.
-Sin embargo, podrán realizarse operaciones con un drone de Clase A en horas nocturnas siempre y cuando se haga en zonas despobladas y libres de obstáculos, y el drone cuente con iluminación que la haga fácilmente visible.
+Sin embargo, podrán realizarse operaciones con un dron de Clase A en horas nocturnas siempre y cuando se haga en zonas despobladas y libres de obstáculos, y el dron cuente con iluminación que la haga fácilmente visible.
 Nota: Como referencia, las horas de salida y puesta del sol con respecto a los aeródromos públicos se encuentran publicadas en la [AIP Colombia](https://www.aerocivil.gov.co/servicios-a-la-navegacion/servicio-de-informacion-aeronautica-ais/aip).
 6. Todo vuelo deberá efectuarse a una altura no superior de 400 ft (123 m AGL) sobre tierra o sobre agua.
-7. Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del drone.
-8. La distancia mínima de las nubes respecto del drone no podrá ser menor de 500 ft (150 m).
+7. Las condiciones de visibilidad no deberán ser inferiores a 5 km, medidos desde la ubicación de la estación de control del dron.
+8. La distancia mínima de las nubes respecto del dron no podrá ser menor de 500 ft (150 m).
 9. La operación solamente podrá realizarse dentro de espacio aéreo Clase G (no controlado).
 10. No se podrá operar desde un aeródromo o en sus proximidades dentro de un radio de 9 km (4,8 NM) medidos desde el ARP.
 11. No se podrá operar desde un helipuerto o en sus proximidades dentro de un radio de 3 km (1,6 NM) medidos desde el ARH.
@@ -60,16 +60,16 @@ Nota: Como referencia, las horas de salida y puesta del sol con respecto a los a
 13. No se podrán realizar operaciones de transporte de objetos de ningún tipo (por ejemplo, paquetería o courier).
 14. No se podrán realizar operaciones de búsqueda y salvamento (SAR) o similares que entorpezcan las ejecutadas por las autoridades y organismos de socorro o sin la debida coordinación previa con estos.
 15. No se podrán realizar operaciones al interior de una zona prohibida, restringida, peligrosa o de entrenamiento del espacio aéreo publicada por la [UAEAC (Aerocivil)](https://www.aerocivil.gov.co/) sin contar con la previa autorización de la [DSNA - Dirección de Servicios de la Navegación aérea](https://www.aerocivil.gov.co/servicios-a-la-navegacion/Gestion-de-los-Servicios-de-Transito-Aereo-ATS/Paginas/Direccion-de-Servicios-a-la-Navegacion-Aerea.aspx), dependencia que coordinará previamente con la [AAAE - Autoridad Aeronáutica de la Aviación de Estado](https://aaaes.fac.mil.co/) cuando ello sea pertinente.
-16. Una persona solamente podrá operar un drone a la vez.
+16. Una persona solamente podrá operar un dron a la vez.
 17. No deberá realizarse la operación desde un vehículo terrestre o acuático o aeronave en movimiento.
-18. No deberá arrojarse objeto alguno desde el drone estando en vuelo.
+18. No deberá arrojarse objeto alguno desde el dron estando en vuelo.
 19. No se podrán transportar animales.
 20. No se podrán realizar operaciones autónomas.
 21. No se podrán transportar materiales explosivos, corrosivos, de riesgo biológico, armas o cualquier tipo de mercancía considerada como peligrosa o prohibida, con excepción de las baterías requeridas para la operación.
 22. No se podrán realizar operaciones dentro de un radio de 2 km (1,1 NM) alrededor de cualquier lugar donde se encuentre el Presidente de la República u otros Jefes de Estado.
 23. No se podrán realizar operaciones dentro de un radio de 1 km (0,6 NM) alrededor del perímetro de bases militares o de policía, cárceles, infraestructura crítica o de cualquier aeronave tripulada en operación.
 24. No se podrán realizar operaciones a menos de 3,6 km (2 NM) de áreas fronterizas ni traspasar límites fronterizos con Estados vecinos.
-25. En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, un drone siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
+25. En aplicación de las reglas generales sobre el derecho de paso y prevención de colisiones, un dron siempre deberá ceder el paso a cualquiera otra aeronave tripulada que esté usando el mismo espacio aéreo.
 
 Si no cumple con todos los elementos anteriormente indicados, entonces se debe hacer la solicitud a la clase B.
 Excepto las limitaciones 21, 22, 23 y 24 que nunca sin importar la categoría no se pueden realizar.
@@ -77,14 +77,14 @@ Excepto las limitaciones 21, 22, 23 y 24 que nunca sin importar la categoría no
 ### Condiciones
 
 1. Antes de iniciar un vuelo, el operador deberá verificar el ambiente operacional, considerando riesgos hacia las personas y propiedades en la vecindad inmediata, tanto en la superficie como en el aire, incluyendo las condiciones meteorológicas locales reinantes, clase de espacio aéreo, restricciones de vuelo en la zona, la ubicación de personas y propiedades y cualquier otro posible peligro en la superficie.
-2. El operador deberá cerciorarse de que cualquier persona que participe en la operación del drone se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
-3. El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y el drone esté funcionando apropiadamente.
+2. El operador deberá cerciorarse de que cualquier persona que participe en la operación del dron se encuentre informada acerca de las condiciones de operación, procedimientos de emergencia, roles y responsabilidades, y peligros potenciales.
+3. El operador deberá cerciorarse de que el sistema de enlace y comunicación entre la estación de control en tierra y el dron esté funcionando apropiadamente.
 4. El operador deberá cerciorarse de que el aparato y su sistema de control a distancia cuentan con disponibilidad suficiente de la energía requerida para la ejecución de la operación.
 5. El operador deberá cerciorarse de que el tiempo total de vuelo en una operación no exceda el 80% de la autonomía total establecida por el fabricante o constructor del UAS.
 Si este parámetro no ha sido definido por el fabricante o constructor, el explotador deberá estimarlo con base en pruebas hechas por él al sistema.
-6. Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar el drone.
-7. Si en el espacio aéreo donde esté operando un drone se encontrare otro drone, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
-8. Si el operador evidencia que hay señales que interfieren con la operación del drone, deberá interrumpirla inmediatamente.
+6. Si el operador percibe la proximidad de una aeronave tripulada, deberá inmediatamente recuperar o aterrizar el dron.
+7. Si en el espacio aéreo donde esté operando un dron se encontrare otro dron, ambos operadores deberán efectuar inmediatamente las coordinaciones necesarias para evitar cualquier riesgo de interferencia o colisión.
+8. Si el operador evidencia que hay señales que interfieren con la operación del dron, deberá interrumpirla inmediatamente.
 9. El operador deberá cerciorarse de realizar la operación dentro de las limitaciones establecidas por el fabricante.
 10. Nadie podrá operar un UAS mientras esté bajo la influencia de bebidas alcohólicas o drogas, prescritas o no, que puedan disminuir su capacidad para efectuar una operación segura.
 
@@ -243,7 +243,7 @@ Es el mismo formulario de la Clase B, pero se debe indicar el proyecto en el que
 
 # Formularios
 
-Una vez se ha seleccionado una clase de operación del drone, se procede a llenar el formulario apropiado.
+Una vez se ha seleccionado una clase de operación del dron, se procede a llenar el formulario apropiado.
 Los formularios están bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
 En dicho lugar se pueden obtener los formularios originales, y unos adaptados para facilitar su diligenciado.
 
@@ -261,7 +261,7 @@ Los [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos) ad
 * [Clase C](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoRegistroClaseC.docx)
 
 La ventaja de usar los formatos de este proyecto es que son en Word, lo cual permite su fácil modificación.
-Por otro lado, el formato base tiene campo para un solo drone y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
+Por otro lado, el formato base tiene campo para un solo dron y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
 
 ## Diligenciamiento
 
@@ -276,14 +276,14 @@ Es importante que los tipos de vuelo que se indiquen queden dentro de la clase s
 
 ### Información técnica
 
-Para la clase B y C es necesario indicar la información técnica del drone.
+Para la clase B y C es necesario indicar la información técnica del dron.
 En el formato propuesto, hay una tabla para llenar esta información más fácilmente.
 
 Aquí una explicación de algunos campos:
 
 * La envergadura es la distancia máxima entre motores; en el caso de un cuadricóptero es la diagonal.
-* La caracterización del drone es el tipo de drone, donde los drones dji son de ala rotatoria multirrotor. 
-* El MTOW es el peso máximo al despegue - Maximum takeoff weight. Esto quiere decir el peso que puede levantar, incluyendo el drone mismo más otra posible carga.
+* La caracterización del dron es el tipo de dron, donde los drones dji son de ala rotatoria multirrotor. 
+* El MTOW es el peso máximo al despegue - Maximum takeoff weight. Esto quiere decir el peso que puede levantar, incluyendo el dron mismo más otra posible carga.
 * Descripción del/de los sistema(s) de recuperación de emergencia - ToDo Realmente no se sabe qué es.
 * Si cuenta con equipo fijo instalado de fábrica - ToDo Realmente no se sabe.
 * Si cuenta con un sistema ADS-B Automatic Dependent Surveillance – Broadcast (Vigilancia Dependiente Automática – Transmisión), el cual permite informarle a otras aeronaves de su posición.
@@ -301,17 +301,17 @@ Una vez preparados los documentos se pueden enviar a [inscripcionuas@aerocivil.g
 ## Clase A
 
 * Carta de solicitud de inclusión - Formulario.
-* Copia de la factura del drone.
-* Fotografía del número de serie del drone.
-* Fotografía de la placa del drone.
+* Copia de la factura del dron.
+* Fotografía del número de serie del dron.
+* Fotografía de la placa del dron.
 
 ## Clase B y C
 
 * Carta de solicitud de inclusión - Formulario.
 * Información técnica del UAS.
-* Copia de la factura del drone.
-* Fotografía del número de serie del drone.
-* Fotografía de la placa del drone.
+* Copia de la factura del dron.
+* Fotografía del número de serie del dron.
+* Fotografía de la placa del dron.
 * Copia del documento de identidad del explotador o NIT.
 * Copia del RUT.
 * Copia del documento de identidad de cada piloto.
