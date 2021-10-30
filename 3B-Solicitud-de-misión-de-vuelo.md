@@ -10,7 +10,7 @@ Y eventualmente, la autorización del propietario para hacer el vuelo, cuando se
 
 * [Autorización propietario](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/AutorizacionPropietario.docx)
 
-Además, se debe generar un archivo KML del vuelo, e incluir copia de la poliza de seguros de responsabilidad ante terceros.
+Además, se debe generar un archivo KML del vuelo, e incluir copia de la póliza de seguros de responsabilidad ante terceros.
 
 ***
 
