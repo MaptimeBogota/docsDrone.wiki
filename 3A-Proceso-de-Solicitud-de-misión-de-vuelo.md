@@ -7,6 +7,7 @@ Para este proceso necesitas:
 * Llenar un formulario.
 * Datos adjuntos.
   * Archivo KMZ
+  * Autorización de propietario o morador
 * Tener una póliza.
 * Enviar los documentos para validación.
 * Esperar respuesta.
@@ -72,12 +73,21 @@ El formato oficial tiene estos problemas:
 0 Otros (experimentales, etc.)
 
 
+Declaración que establezca que el(los) dispositivo(s) UAS se encuentran en condiciones técnicas apropiadas para la operación propuesta en condiciones seguras.
+
+
+* Autorización de los propietarios
+
+copia de la autorización escrita del propietario o morador del predio, si ello aplicare.
+
+
+
 Artículos de la póliza
 1827, 1835, 1842 y 1900 del Código de Comercio.
 
 * Seguro.
   * Zurich, La Provisora o Mapfre.
-
+ Incluir certificado de pago de la póliza emitido por la aseguradora.
 
 Archivo KMZ / KML
 
@@ -89,3 +99,6 @@ Qué se incluye? Área, polígono o tramo donde se efectuará la operación
 Análisis de riesgo
 la forma de mitigación de los riesgos en cada escenario
 Para cada área de operación se debe crear un procedimiento.
+
+
+En la resolución del ministerio de transporte indica explícitamente la dirección de correo autorizacionesuas@aerocivil.gov.co, sin embargo esta no funciona y se debe usar atencionalciudadano@aerocivil.gov.co
