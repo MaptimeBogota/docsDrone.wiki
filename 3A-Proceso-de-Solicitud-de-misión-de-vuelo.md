@@ -169,7 +169,6 @@ Para poder realizar el vuelo, se requiere una póliza de seguros de acuerdo a lo
 4. Trescientos noventa y nueve mil ochocientos setenta y tres gramos de oro puro, más diez gramos de oro puro por kilogramo que pase de los veinte mil kilogramos, para aeronaves que pesen más de veinte mil y no excedan de cincuenta mil kilogramos, y
 5. Seiscientos noventa y nueve mil ochocientos setenta y tres gramos de oro puro, más seis gramos con sesenta y seis centigramos por kilogramo que pase de los cincuenta mil kilogramos, para aeronaves que pesen más de cincuenta mil kilogramos.
 * La indemnización en caso de muerte o lesiones no excederá de treinta y tres mil trescientos treinta y tres gramos de oro puro por persona fallecida o persona lesionada.
-Artículos de la póliza
 * ARTÍCULO 1842. <RESPONSABILIDAD DEL EXPLOTADOR QUE CAUSE ABORDAJE>. El explotador que cause un abordaje será responsable de la muerte, lesiones o retrasos causados a personas a bordo de otras aeronaves y de la destrucción, pérdida, daños, retrasos o perjuicios a dichas aeronaves y a los bienes a bordo de las mismas, de conformidad con los artículos 1834 y 1839.
 * ARTÍCULO 1900. <OBLIGACIONES DE LA EMPRESA DE TRANSPORTE PÚBLICO A CAUCIONAR LA RESPONSABILIDAD CIVIL>. Las empresas de transporte público quedan obligadas a caucionar la responsabilidad civil de que tratan los capítulos VI, VII y XII mediante:
 
