@@ -1,6 +1,8 @@
 En este Wiki encontrarás:
 
 * Los pasos necesarios para hacer diferentes procesos alrededor de los drones en Colombia.
-* Los formatos a llenar como parte de los procesos.
+Aquí explicamos en detalle cada etapa o campo que sea necesario llenar durante los procesos.
+* Los formatos a llenar como parte de los diferentes procesos.
 * Ejemplos de formatos llenados.
-* Documentos plantilla necesarios para la operación de tu drone.
+
+La documentación apunta a varios formatos que hacen parte del proyecto para que puedas avanzar sin problemas.
