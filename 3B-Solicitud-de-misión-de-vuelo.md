@@ -2,7 +2,7 @@ Esta página tiene el link al formulario que hay que llenar para la solicitud de
 
 * [FSO](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoSolicitudVuelo.docx)
 
-Además, hay se debe llenar una matriz de riesgos.
+También, hay se debe llenar una matriz de riesgos.
 
 * [Matriz de riesgos](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/MatrizDeRiesgos.xlsx)
 
