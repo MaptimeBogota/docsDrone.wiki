@@ -1,49 +1,48 @@
-Después de realizados los pasos de esta página, haber sido aprobados por la Aerocivil podrás hacer tu vuelo de drone.
-La primera vez que lo hagas puede ser más estricto, y te revisarán los documentos con más detalle.
-Los vuelos subsiguientes serán más fáciles y el proceso será repetitivo.
+Después de que realices los pasos de esta página, y haber sido aprobados los documentos por la Aerocivil, podrás hacer tu vuelo de drone.
+La primera vez que lo hagas puede ser más complicado, ya que te revisarán los documentos con más detalle.
+Los vuelos subsiguientes serán más fáciles y el proceso comenzará a ser repetitivo.
 
 Para este proceso necesitas:
 
-* Llenar un formulario.
+* Llenar un formulario de solicitud de operación.
 * Datos adjuntos.
-  * Archivo KMZ
-  * Autorización de propietario o morador
-* Tener una póliza.
+  * Archivo KMZ que muestra el área de vuelo.
+  * Autorización de propietario o administrador del inmueble a sobrevolar.
+* Contratar una póliza de responsabilidad extra contractual.
 * Enviar los documentos para validación.
 * Esperar respuesta.
 
-Antes de seguir, para poder solicitar autorización de vuelo tienes que estar registrado como explotador / operador de drones.
+Antes de seguir, para poder solicitar autorización de vuelo tienes que estar registrado como explotador / operador de drones de clase B o C.
 
 # Formulario de solicitud de vuelo
 
 El formulario está bajo el directorio [formatos](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos).
 En dicho lugar se puede descargar el formulario original de la Aerocivil, y uno adaptado para facilitar su diligenciado.
 
-El formulario también se puede obtener desde la [página de la Aerocivil](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20SOLICITUD%20DE%20VUELO%20UAS_AEROCIVILCOL.pdf).
-
-El formato original tiene unos cambios con tamaños incómodos para diligenciar.
-Además, tiene una última hoja de comentarios internos que no aplica.
+El formulario también se puede obtener directamente desde la [página de la Aerocivil](https://www.aerocivil.gov.co/servicios-a-la-navegacion/sistema-%20de-aeronaves-pilotadas-a-distancia-rpas-drones/documentos2021/FORMATO%20SOLICITUD%20DE%20VUELO%20UAS_AEROCIVILCOL.pdf).
 
 El [formato](https://github.com/MaptimeBogota/docsDrone/tree/main/formatos) adaptado de este proyecto es:
 
 * [Clase A](https://github.com/MaptimeBogota/docsDrone/blob/main/formatos/FormatoSolicitudVuelo.docx)
 
-La ventaja de usar el formato de este proyecto es que su formato en Word, lo cual permite su fácil modificación.
-Por otro lado, el formato base tiene campo para un solo drone y un solo piloto, pero puede ser aumentado para cualquier cantidad de drones o de pilotos.
+El formato original tiene unos campos con tamaños incómodos para diligenciar.
+Además, tiene una última hoja de comentarios internos que no aplica.
 
 El formato oficial tiene estos problemas:
 
-* No es un formato editable en modo digital, solo a mano.
-* Tiene uno intensivo de mayúsculas, inclusive en palabras que no son nombres propios, por lo que tiene mala ortografía.
-* Incluye partes de la normatividad que hacer más largo el formulario.
+* No es un formato editable en modo digital, solo a mano. O toca volver a escribirlo, como este proyecto lo hizo, donde lo transcribió en Word para permitir su diligenciamiento.
+* Tiene uno intensivo de mayúsculas, inclusive en palabras que no son nombres propios, por lo tanto tiene mala ortografía.
+* Incluye partes de la normatividad que hace más largo el formulario. En cierta forma es irrevelanta.
 * Tiene espacios fijos para la cantidad de drones y de pilotos. Si se requieren más no es fácil extenderlo.
-* Hace referencia a empresas, siendo que la inscripción de explotador puede ser una persona natural.
+* Hace referencia a empresas como explotador. Sin embargo, la inscripción de explotador puede ser una persona natural.
 * Los formatos de fechas que manejan no son estándar a lo largo del formulario.
 * El campo de la descripción de la operación termina siendo de un ancho restringido, ya que el título del campo usa mucho espacio.
-* Las zonas en las que toca marcar con un chulo no son claras y son muy grandes.
-* El formulario no parece terminado, ya que tiene una zona en rojo que hace referencia a un numeral X X X X.
+* Hay campos repetidos y otros no son muy claros en la forma como deben diligenciarse.
+* Los campos de área de operación en los que toca marcar con un chulo no son claras y son muy grandes.
+* El formulario no parece terminado, ya que tiene una zona en rojo que hace referencia a un numeral X X X X del RAC 91.
 * La firma del solicitante está en una hoja separada del resto del documento, lo cual es legalmente peligroso.
-* El formulario oficial termina con un comentario.
+* El formulario oficial termina con un comentario sobre cómo realmente debería ser.
+* El formulario combina instrucciones y campos a diligenciar, lo cual lo hace confuso.
 
 ## Diligenciamiento
 
