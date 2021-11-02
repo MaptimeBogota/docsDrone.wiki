@@ -103,8 +103,10 @@ Igualmente, como parte de la matriz de riesgo esto se debe incluir.
 
 * Radio de operación de 9 Km del ARP de un aeródromo controlado / no controlado.
 La Aerocivil tiene un listado de aeropuertos.
+  * Ver [mapa de restricción en Bogotá](https://umap.openstreetmap.co/m/3194/)
 * Radio de operación de 3 Km del ARH de un aeródromo controlado / no controlado.
 La Aerocivil tiene un listado de aeropuertos.
+  * Ver [mapa de restricción en Bogotá](https://umap.openstreetmap.co/m/3194/)
 * Áreas restringidas – SKR.
 * Áreas prohibidas – SKP.
 * Áreas peligrosas – SKD.
