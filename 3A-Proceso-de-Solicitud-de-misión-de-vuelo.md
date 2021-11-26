@@ -189,7 +189,12 @@ Hemos visto que las siguientes ofrecen servicios de este tipo:
 
 * [Zurich](https://www.zurichseguros.com.co/-/media/project/zwp/colombia/docs/clausulados/clausulado-drones-uav001.pdf).
 * [La Previsora](https://www.previsora.gov.co/content/p%C3%B3liza-de-aviaci%C3%B3n).
+  * No ofrece seguro para drones.
 * [Mapfre](https://www.mapfre.com.co/seguros-especializados/seguro-aviacion/).
+
+### La Previsora
+
+No ofrecen como se ve aquí: ![](https://raw.githubusercontent.com/MaptimeBogota/docsDrone/main/images/PrevisoraNoSeguroDrones.png)
 
 Una vez hemos contratado el seguro, debemos anexar el certificado de pago de la póliza emitido por la aseguradora.
 
