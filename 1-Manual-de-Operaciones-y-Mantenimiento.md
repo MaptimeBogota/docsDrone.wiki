@@ -64,12 +64,34 @@ Las zonas de no vuelo en Bogotá están en el mapa: https://umap.openstreetmap.c
 * El drone solo se debe sacar en el área de despegue. De la misma forma, solo se deben desplegar los brazos y las hélices cuando se vaya a volar.
 * Si se debe cambiar de lugar de despegue, se debe guardar completamente el drone en su maleta.
 * Siempre se debe cargar el tapete de aterrizaje.
+* La maleta de transporte debe desplazarse con cuidado, sin espicharla, ni empilar cosas sobre esta.
 
 # Vuelo
 
 * El drone debe despegar en una superficie plana y sin obstáculos.
 * Si el área de despegue tiene pasto o obstáculos similares, se debe usar el tapete de aterrizaje.
 * Si el área de despegue tiene muchas partículas como tierra o arena, se debe usar el tapete de aterrizaje.
+* No se debe quitar la batería cuando las hélices están activas.
+* Si el drone está en tierra, el piloto debe estar muy atento del control y de las personas cercanas al drone. Procurar tener el drone con una sola mano cuando el drone está en tierra.
+* Antes de comenzar el vuelo se debe verificar la situación climática con la aplicación UAV forecast.
+* Antes de iniciar motores y de despegar se debe asegurar que no hay personas alrededor del drone, al menos 10 metros.
+* Antes de despegar se debe revisar todos los indicadores de la aplicación de pilotaje: Batería del drone, del control y del celular.
+* No se debe comenzar un vuelo con menos 30% de carga en las baterías o el control.
+* No se puede hacer un vuelo si la cantidad de satélites no es suficiente para determinar bien la posición.
+* No se debe volar en temperaturas inferiores a 5 grados celsius o superiores a 35 grados celsius.
+* Si el vuelo anterior se hizo en la misma ubicación hace más de 15 días, se debe recalibrar el drone.
+* Si el vuelo anterior se hizo a una distancia superior de 30 km del actual, se debe recalibrar.
+
+# Baterías
+
+* Las baterías se deben cargar una vez están aclimatadas. No se pueden cargar después de un vuelo, cuando siguen aún calientes.
+
+# Otros
+
+* Si las baterías entran en contacto con líquidos, se deben revisar muy bien, antes de usarlas en un siguiente vuelo. Ante la mínima duda, descartarlas.
+* Si el drone de moja, no podrá ser volado durante las siguientes 24 horas.
+* El drone, ni las baterías deben ser abiertas. Todo mantenimiento mayor debe realizarse en un laboratorio dedicado.
+* Los cables del cargador no pueden tener daño: cables abiertos, componentes partidos.
 
 ## Método de inspección
 
@@ -109,3 +131,8 @@ Estas son las práticas de almacenamiento:
 * Guardar las baterías en un estuche especial antifuego. Esto para evitar accidentes en caso de que una batería se incendie.
 * Las baterías se guardan semi cargadas. No al 100% , no completamente vacías.
 * Si una batería está al 100%, prenderla y dejarla descargar libremente durante un tiempo.
+* Cada 3 mese las baterías se debe descargar y cargar completamente.
+
+# Referencias
+
+* Drone Maintenance Checklist. 2017. https://store.dji.com/guides/properly-maintain-drone/
