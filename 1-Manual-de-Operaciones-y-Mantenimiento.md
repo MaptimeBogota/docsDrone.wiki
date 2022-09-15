@@ -133,6 +133,10 @@ Estas son las práticas de almacenamiento:
 * Si una batería está al 100%, prenderla y dejarla descargar libremente durante un tiempo.
 * Cada 3 mese las baterías se debe descargar y cargar completamente.
 
+# 15. Método de gestión documental y de registros.
+
+Todo vuelo debe registrarse en la libreta que está en la maleta del drone. En la libreta se debe especificar la fecha, hora, lugar y duración del vuelo. Además, si hubo alguna novedad se debe describir.
+
 # Referencias
 
 * Drone Maintenance Checklist. 2017. https://store.dji.com/guides/properly-maintain-drone/
