@@ -28,7 +28,6 @@ ToDo
 
 
 
-- Definiciones y abreviaturas utilizadas. Para capítulo 1.
 - Información general y detallada de la empresa (explotadora) u operador (Piloto). Para capítulo 5.
 - Información del explotador en la operación. Para capítulo 5.
 - Características físicas y de funcionamiento detalladas del equipo o equipos que se utilizarán en las misiones. Para capítulo 6.
@@ -55,7 +54,73 @@ Las zonas de no vuelo en Bogotá están en el mapa: https://umap.openstreetmap.c
 
 -----
 
-# 14 - Métodos, procedimientos y prácticas aplicables al mantenimiento de los UAS.
+# 1. Introducción.
+
+Este manual de operaciones y mantenimiento contiene todos los detalles necesarios para conocer el entorno del vuelo de drones.
+
+## Definiciones y abreviaturas.
+
+* Drone: Vehículo no tripulado, propulsado por por motores eléctricos. En el contexto de este manual es el drone dji Mavic Air II.
+* UAV: Unmaned Aerial Vehicle, o vehículo aéreo no tripulado.
+
+# 2. Lista de contenido.
+
+ToDo.
+
+# 3. Declaración de cumplimiento.
+
+ToDo.
+
+# 4. Control del manual y revisiones.
+
+Versión inicial 
+| Fecha  | Autor | Descripción |
+| ------ | ----- | ----------- |
+| 2022-09-27 | Andres Gomez | Versión inicial. |
+
+# 5. Descripción de la organización.
+
+##  1. Estructura (organigrama).
+
+La estructura de esta organización se compone por solo una persona:
+
+* Andrés Gómez
+
+El manual está orientado a este solo este usuario.
+
+## 2. Personal involucrado (operadores, observadores, técnicos a cargo del mantenimiento, etc.).
+
+No hay operadores, observadores o técnicos de mantenimiento.
+
+## 3. Responsabilidad y deberes del personal.
+
+Las personas a las que este manual está dirigido deben cumplir con los lineamientos de este manual, para poder ejercer sus responsabilidades asignadas
+
+# 6. Descripción de los UAS que se operarán.
+
+La aeronave que se 
+
+# 7. Limitaciones y condiciones de operación.
+
+# 8. Control operacional (descripción del método de supervisión de las operaciones).
+
+# 9. Procedimientos operacionales normales (deben incluir las recomendaciones del fabricante en el manual de usuario de cada UAS y las listas de verificación).
+
+# 10. Procedimientos operacionales de emergencia (listas de verificación en situaciones de emergencia).
+
+# 11. Operaciones especiales, si aplican (nocturna, transporte, etc.).
+
+# 12. Gestión de riesgos y errores.
+
+## 1. Identificación de peligros.
+
+## 2. Evaluación y estrategias de mitigación de riesgos.
+
+## 3. Proceso de definición y aplicación de medidas correctivas.
+
+# 13. Método de gestión de accidentes e incidentes.
+
+# 14. Métodos, procedimientos y prácticas aplicables al mantenimiento de los UAS.
 
 ## Transporte
 
