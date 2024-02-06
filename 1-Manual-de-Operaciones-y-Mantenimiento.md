@@ -77,6 +77,7 @@ Versión inicial
 | Fecha  | Autor | Descripción |
 | ------ | ----- | ----------- |
 | 2022-09-27 | Andres Gomez | Versión inicial. |
+| 2024-02-06 | Andres Gomez | Mejoramiento de la seguridad operacional. |
 
 # 5. Descripción de la organización.
 
@@ -94,11 +95,11 @@ No hay operadores, observadores o técnicos de mantenimiento.
 
 ## 3. Responsabilidad y deberes del personal.
 
-Las personas a las que este manual está dirigido deben cumplir con los lineamientos de este manual, para poder ejercer sus responsabilidades asignadas
+Las personas a las que este manual está dirigido deben cumplir con los lineamientos de este manual, para poder ejercer sus responsabilidades asignadas.
 
 # 6. Descripción de los UAS que se operarán.
 
-La aeronave que se 
+La aeronave que se vuela es un DJI Mavic Air II.
 
 # 7. Limitaciones y condiciones de operación.
 
@@ -106,7 +107,83 @@ La aeronave que se
 
 # 9. Procedimientos operacionales normales (deben incluir las recomendaciones del fabricante en el manual de usuario de cada UAS y las listas de verificación).
 
+## Seguridad operacional
+
+### Preparar una misión
+
+* Desocupar la tarjeta de memoria, para que tenga la capacidad total.
+* Revisar que el drone tiene la memoria instalada.
+* Cargar las 3 baterías.
+* Revisar la carga del control.
+* Alistar todo dentro de la maleta del drone: aeronave, control, libreta de vuelos, esfero, carné de piloto, filtros. Baterías en el estuche de seguridad.
+* Revisar las construcciones del área, y el arbolado por medio de foto satelital.
+* Cargar el celular al máximo para tener carga durante el vuelo.
+* Abrir la aplicación de pilotaje del drone, para ver si funciona correctamente o solicita una actualización.
+
+### Para comenzar una operación se debe:
+
+* Buscar un área de despegue plana, sin pasto ni arena, para que las hélices se puedan mover sin problema.
+* Revisar el área donde se va a despegar:
+  * Qué elementos hay de baja altura cerca del área de despegue. El área debe estar libre hacia el cielo, de manera que no haya árboles, techos o similares. Esto es para que el drone establezca una zona de retorno seguro.
+* Preparar el drone:
+  * Sacar la pila del estuche de seguridad, y verificar el número con el que se comienza la operación.
+  * Quitar el seguro rojo que bloquea las hélices.
+  * Abrir los brazos del drone, y revisar que están bien.
+  * Instalar la pila en el drone.
+  * Extender las hélices y revisar que están bien.
+  * Quitar el protector de la cámara.
+* Ubicar el drone en la zona de despegue.
+  * Puede usarse la plataforma de despegue para evitar pasto, arena u otros elementos que interfieran en el despegue y aterrizaje.
+* Preparar el control:
+  * Extraer la antena.
+  * Instalar las palancas.
+  * Extraer el cable.
+  * Instalar el teléfono y conectar el cable.
+  * Poner el celular en "No molestar".
+  * Abrir la aplicación que se vaya a usar para manejar el drone: DJI o Litchi.
+  * Prender el control.
+  * Prender el drone. Asegurarse que el drone está cogido con solo una mano durante este proceso.
+
+### Vuelo
+
+* Revisar la luminosidad del drone. Si no se bien, cambiar el filtro.
+* Esperar a que el drone establezca la posición casa, antes de comenzar el vuelo.
+* Ajustar la cámara de acuerdo a donde se vaya a tomar fotos.
+* Activar el modo de grabación o toma de fotos.
+* Revisar constantemente la ubicación del drone por el mapa y visualmente.
+* Como la mayoría de vuelos es para ortofotos, asegurar que la altura está por encima de los árboles y construcciones.
+* Asegurarse que la zona marcada como casa, permanece desocupada, no hay algo que la interrumpe, y que no hay personas.
+
+### Pasos después del vuelo.
+
+* Asegurarse que el control está tomado con una sola mano, antes de apagarlo.
+* Revisar las hélices.
+* Revisar el gimbal.
+* Quitar la bateria y guardarla en el estuche de seguridad.
+* Cerrar las hélices y los brazos del drone.
+* Poner el protector de la cámara.
+* Poner el seguro de las hélices alrededor del drone.
+* Guardar el drone en el estuche.
+* Desactivar control:
+  * Apagar el control.
+  * Desconectar el celular.
+  * Guardar el cable.
+  * Bajar la antena.
+  * Quitar las palancas y guardarlas.
+  * Poner el control en el estuche.
+* Registrar el vuelo en la libreta de vuelos. Escribir el propósito del vuelo, el lugar, la duración, la altura máxima, y toda novedad que haya ocurrido.
+
+### Pasos posteriores al vuelo
+
+* Descargar las imágenes de la tarjeta del drone.
+* Cargar las baterías.
+* Limpiar hélices, cuerpo del drone y lente de la cámara.
+
 # 10. Procedimientos operacionales de emergencia (listas de verificación en situaciones de emergencia).
+
+## Pérdida de comunicación entre el drone y el control.
+
+* Asegurarse la 
 
 # 11. Operaciones especiales, si aplican (nocturna, transporte, etc.).
 
