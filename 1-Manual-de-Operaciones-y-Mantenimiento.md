@@ -107,9 +107,7 @@ La aeronave que se vuela es un DJI Mavic Air II.
 
 # 9. Procedimientos operacionales normales (deben incluir las recomendaciones del fabricante en el manual de usuario de cada UAS y las listas de verificación).
 
-## Seguridad operacional
-
-### Preparar una misión
+## Preparar una misión
 
 * Desocupar la tarjeta de memoria, para que tenga la capacidad total.
 * Revisar que el drone tiene la memoria instalada.
@@ -118,13 +116,18 @@ La aeronave que se vuela es un DJI Mavic Air II.
 * Alistar todo dentro de la maleta del drone: aeronave, control, libreta de vuelos, esfero, carné de piloto, filtros. Baterías en el estuche de seguridad.
 * Revisar las construcciones del área, y el arbolado por medio de foto satelital.
 * Cargar el celular al máximo para tener carga durante el vuelo.
-* Abrir la aplicación de pilotaje del drone, para ver si funciona correctamente o solicita una actualización.
+* Abrir la aplicación de pilotaje del drone, para ver si funciona correctamente o solicita una actualización. Igualmente, revisar si el drone necesita un nuevo firmware.
+* Tener hélices de repuesto en caso de necesidad.
+* Preparar las gafas y gorra para mejor visibilidad si hay sol.
+* Revisar el pronóstico del clima que se prevé va a hacer.
 
-### Para comenzar una operación se debe:
+## Comenzar una operación
 
+* Revisar condiciones humanas del piloto: Cansancio, hidratación, alimentación.
+* Analizar el cielo, y las nubes. Si va a llover se cancela el vuelo.
 * Buscar un área de despegue plana, sin pasto ni arena, para que las hélices se puedan mover sin problema.
 * Revisar el área donde se va a despegar:
-  * Qué elementos hay de baja altura cerca del área de despegue. El área debe estar libre hacia el cielo, de manera que no haya árboles, techos o similares. Esto es para que el drone establezca una zona de retorno seguro.
+  * Qué elementos hay de baja altura cerca del área de despegue. El área debe estar libre hacia el cielo, de manera que no haya árboles, techos o similares cerca. Esto es para que el drone establezca una zona de retorno seguro.
 * Preparar el drone:
   * Sacar la pila del estuche de seguridad, y verificar el número con el que se comienza la operación.
   * Quitar el seguro rojo que bloquea las hélices.
@@ -133,7 +136,7 @@ La aeronave que se vuela es un DJI Mavic Air II.
   * Extender las hélices y revisar que están bien.
   * Quitar el protector de la cámara.
 * Ubicar el drone en la zona de despegue.
-  * Puede usarse la plataforma de despegue para evitar pasto, arena u otros elementos que interfieran en el despegue y aterrizaje.
+  * Puede usarse la plataforma (landing pad) de despegue para evitar pasto, arena u otros elementos que interfieran en el despegue y aterrizaje.
 * Preparar el control:
   * Extraer la antena.
   * Instalar las palancas.
@@ -143,20 +146,22 @@ La aeronave que se vuela es un DJI Mavic Air II.
   * Abrir la aplicación que se vaya a usar para manejar el drone: DJI o Litchi.
   * Prender el control.
   * Prender el drone. Asegurarse que el drone está cogido con solo una mano durante este proceso.
+* Si hay mucho sol, usar las gafas y la gorra.
+* Calibrar la brújula de la aeronave, por medio de la aplicación.
 
 ### Vuelo
 
-* Revisar la luminosidad del drone. Si no se bien, cambiar el filtro.
-* Esperar a que el drone establezca la posición casa, antes de comenzar el vuelo.
-* Ajustar la cámara de acuerdo a donde se vaya a tomar fotos.
+* Revisar la luminosidad de la imagen del drone. Si no se bien, cambiar el filtro.
+* Esperar a que el drone establezca la posición casa, antes de comenzar el vuelo. Esto implica que se tiene información de varios satélites.
+* Inclinar la cámara de acuerdo a donde se vaya a tomar fotos.
 * Activar el modo de grabación o toma de fotos.
 * Revisar constantemente la ubicación del drone por el mapa y visualmente.
 * Como la mayoría de vuelos es para ortofotos, asegurar que la altura está por encima de los árboles y construcciones.
-* Asegurarse que la zona marcada como casa, permanece desocupada, no hay algo que la interrumpe, y que no hay personas.
+* Asegurarse que la zona marcada como casa, permanece desocupada, que no hay algo que la interrumpe, y que no hay personas cerca. No alejarse del punto marcado como casa.
 
 ### Pasos después del vuelo.
 
-* Asegurarse que el control está tomado con una sola mano, antes de apagarlo.
+* Asegurarse que el control está tomado con una sola mano, antes de apagar el drone.
 * Revisar las hélices.
 * Revisar el gimbal.
 * Quitar la bateria y guardarla en el estuche de seguridad.
@@ -183,7 +188,7 @@ La aeronave que se vuela es un DJI Mavic Air II.
 
 ## Pérdida de comunicación entre el drone y el control.
 
-* Asegurarse la 
+* Asegurarse que el punto marcado como casa está libre. El drone aterrizará ahí.
 
 # 11. Operaciones especiales, si aplican (nocturna, transporte, etc.).
 
@@ -196,6 +201,12 @@ La aeronave que se vuela es un DJI Mavic Air II.
 ## 3. Proceso de definición y aplicación de medidas correctivas.
 
 # 13. Método de gestión de accidentes e incidentes.
+
+En la libreta de vuelos de drone, se debe escribir en detalle el accidente o incidente, indicando las posibles causas que dieron origen a este evento. Si hubo un accidente material, contactar a los dueños o responsables del material para verificar daños. Si el accidente es con personas o animales, hacer una validación inicial básica, y en caso de ser necesario, llevar a un centro médico.
+
+En caso de accidente, contactar a la Dirección Técnica de Investigación de Accidentes de la UAEAC (DIACC) reportando el evento, por medio de  “Formato Notificación del Suceso” que encuentra en https://www.aerocivil.gov.co/autoridadde-la-aviacion-civil/investigacion/Pages/DIACC.aspx.
+
+Cancelar todo vuelo subsiguiente con el drone, hasta que se termine la investigación. Igualmente, el drone debe ser llevado a un taller para su revisión.
 
 # 14. Métodos, procedimientos y prácticas aplicables al mantenimiento de los UAS.
 
@@ -221,8 +232,9 @@ La aeronave que se vuela es un DJI Mavic Air II.
 * No se debe comenzar un vuelo con menos 30% de carga en las baterías o el control.
 * No se puede hacer un vuelo si la cantidad de satélites no es suficiente para determinar bien la posición.
 * No se debe volar en temperaturas inferiores a 5 grados celsius o superiores a 35 grados celsius.
+* No se deben hacer vuelos antes de la 7 am ni después de las 5 pm.
 * Si el vuelo anterior se hizo en la misma ubicación hace más de 15 días, se debe recalibrar el drone.
-* Si el vuelo anterior se hizo a una distancia superior de 30 km del actual, se debe recalibrar.
+* Si el vuelo anterior se hizo a una distancia superior de 30 km de la ubicación actual, se debe recalibrar.
 
 # Baterías
 
@@ -271,9 +283,9 @@ Con respecto al cuerpo del drone, se revisa lo siguientes:
 Estas son las práticas de almacenamiento:
 
 * Guardar las baterías en un estuche especial antifuego. Esto para evitar accidentes en caso de que una batería se incendie.
-* Las baterías se guardan semi cargadas. No al 100% , no completamente vacías.
+* Las baterías se guardan semi cargadas. No al 100%, no completamente vacías.
 * Si una batería está al 100%, prenderla y dejarla descargar libremente durante un tiempo.
-* Cada 3 mese las baterías se debe descargar y cargar completamente.
+* Si no se usa el drone, cada 3 meses las baterías se debe descargar y cargar completamente.
 
 # 15. Método de gestión documental y de registros.
 
